@@ -8,6 +8,8 @@ authors:
   - family-names: "Laisa"
     given-names: "Wafial Hasnat"
 version: "1.0.0"
+doi: 10.5281/zenodo.24894049
+date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/Ariful21m/Brats-corruption-robustness"
 preferred-citation:
