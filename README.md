@@ -1,9 +1,10 @@
 # Brain tumor segmentation under MRI corruption: background and training-run effects
 
+[![DOI](https://zenodo.org/badge/github/1485277034.svg)](https://doi.org/10.5281/zenodo.24894049)
 Code, executed notebooks, results, tables and figures for the article
 **Evaluating Robustness of Brain Tumor Segmentation Networks Under MRI Corruption: Background and Training-Run Effects** (manuscript under review).
 
-Model weights: **Zenodo https://doi.org/10.5281/zenodo.24633895** · Code archive: **Zenodo DOI added after release v1.0**
+Model weights: **Zenodo https://doi.org/10.5281/zenodo.24633895** · Code archive: **Zenodo https://doi.org/10.5281/zenodo.24894049**
 
 ---
 
