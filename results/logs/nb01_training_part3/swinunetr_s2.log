@@ -1,0 +1,13 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795451917.326870    1242 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+[swinunetr s2] epoch 1/20 loss 0.6468 | val WT 0.7774 TC 0.7939 ET 0.7704 | best 0.7774 | 18.6 min
+[swinunetr s2] epoch 2/20 loss 0.1768 | val WT 0.9060 TC 0.8087 ET 0.7741 | best 0.9060 | 18.8 min
+[swinunetr s2] epoch 3/20 loss 0.1292 | val WT 0.9033 TC 0.8203 ET 0.7946 | best 0.9060 | 19.1 min
+[swinunetr s2] epoch 4/20 loss 0.1122 | val WT 0.9166 TC 0.8202 ET 0.7951 | best 0.9166 | 19.1 min
+[swinunetr s2] epoch 5/20 loss 0.1014 | val WT 0.9180 TC 0.8428 ET 0.7914 | best 0.9180 | 19.1 min
+[swinunetr s2] epoch 6/20 loss 0.0942 | val WT 0.9145 TC 0.8393 ET 0.7996 | best 0.9180 | 19.1 min
+[swinunetr s2] epoch 7/20 loss 0.0875 | val WT 0.9179 TC 0.8364 ET 0.8150 | best 0.9180 | 19.1 min
+[swinunetr s2] epoch 8/20 loss 0.0830 | val WT 0.9152 TC 0.8223 ET 0.7917 | best 0.9180 | 19.1 min
+[swinunetr s2] epoch 9/20 loss 0.0778 | val WT 0.9178 TC 0.8280 ET 0.8086 | best 0.9180 | 19.0 min
+[swinunetr s2] epoch 10/20 loss 0.0735 | val WT 0.9084 TC 0.8226 ET 0.8156 | best 0.9180 | 19.1 min
+finished /kaggle/working/runs/swinunetr_s2 best val WT 0.918

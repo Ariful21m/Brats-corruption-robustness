@@ -1,0 +1,20 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795622069.393632      77 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+15:54:31 BraTS 2020 NIfTI cases: 369
+15:57:47 Gate N map: h5 volume 16 -> BraTS20_Training_016 (FLAIR r = 1.00000, op = (False, 0, False))
+15:57:54 Gate N map: h5 volume 19 -> BraTS20_Training_019 (FLAIR r = 1.00000, op = (False, 0, False))
+15:58:02 Gate N map: h5 volume 21 -> BraTS20_Training_021 (FLAIR r = 1.00000, op = (False, 0, False))
+15:58:09 Gate N map: h5 volume 25 -> BraTS20_Training_025 (FLAIR r = 1.00000, op = (False, 0, False))
+15:58:16 Gate N map: h5 volume 29 -> BraTS20_Training_029 (FLAIR r = 1.00000, op = (False, 0, False))
+15:58:18 Gate N channel 0: flair (1.00000)
+15:58:19 Gate N channel 1: t1 (1.00000)
+15:58:21 Gate N channel 2: t1ce (1.00000)
+15:58:22 Gate N channel 3: t2 (1.00000)
+15:59:11 Gate N normalisation slice_zscore_all           max |error| = 2.384e-07
+15:59:11 Gate N normalisation slice_zscore_all_ddof1     max |error| = 1.297e-03
+15:59:11 Gate N normalisation slice_zscore_joint         max |error| = 1.260e+02
+15:59:11 Gate N normalisation volume_zscore_all          max |error| = 1.461e+02
+15:59:11 Gate N normalisation slice_minmax               max |error| = 1.482e+02
+15:59:12 Gate N labels (h5 channel -> seg label Dice): {0: 1.0, 1: 1.0, 2: 1.0}
+16:13:50 Gate N functional check slice_zscore_all: max |Dice(NIfTI) - Dice(h5)| = 0.00000
+16:13:50 GATE N PASS: norm = slice_zscore_all, exact = True, op = (False, 0, False), channels = ['flair', 't1', 't1ce', 't2']

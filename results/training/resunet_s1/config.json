@@ -1,0 +1,25 @@
+{
+  "arch": "resunet",
+  "seed": 1,
+  "gpu": 0,
+  "max_epochs": 20,
+  "min_epochs": 8,
+  "patience": 5,
+  "lr": 0.0001,
+  "wd": 1e-05,
+  "bs": 16,
+  "neg_frac": 0.5,
+  "workers": 2,
+  "pilot_iters": 0,
+  "out": "/kaggle/working/runs",
+  "n_pos": 17185,
+  "n_neg_pool": 17056,
+  "n_neg_per_epoch": 8528,
+  "iters_per_epoch": 1607,
+  "params": 32431107,
+  "chmap": {
+    "NCR": 0,
+    "ED": 1,
+    "ET": 2
+  }
+}

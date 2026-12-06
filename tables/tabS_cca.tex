@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Effect of connected-component post-processing on Dice in Scenario A. Components < 100 voxels removed or largest component kept; mean change and Wilcoxon p (n = 74); S3: mean of the six corruptions.}
+\label{tab:tabS_cca}
+\small
+\begin{tabular}{l l l l l l l}
+\toprule
+Model & Condition & Dice raw & Dice, components ≥100 voxels & Dice, largest component & FP voxels in components not touching GT & Components \\
+\midrule
+U-Net s0 & Clean & 0.8712 & 0.8716 (+0.0004, p <0.001) & 0.8666 (-0.0045, p 0.019) & 517 & 9.7 \\
+U-Net s0 & S3, mean of 6 & 0.7820 & 0.7828 (+0.0009, p <0.001) & 0.7842 (+0.0022, p 0.001) & 2,255 & 16.4 \\
+Attention U-Net s0 & Clean & 0.8822 & 0.8828 (+0.0006, p <0.001) & 0.8770 (-0.0052, p 0.003) & 550 & 7.4 \\
+Attention U-Net s0 & S3, mean of 6 & 0.7760 & 0.7768 (+0.0008, p <0.001) & 0.7759 (-0.0001, p 0.007) & 2,255 & 13.1 \\
+ResUNet s0 & Clean & 0.8671 & 0.8674 (+0.0002, p <0.001) & 0.8634 (-0.0038, p 0.010) & 686 & 10.1 \\
+ResUNet s0 & S3, mean of 6 & 0.7464 & 0.7473 (+0.0009, p <0.001) & 0.7490 (+0.0025, p 0.002) & 2,432 & 16.7 \\
+DAR-UNet s0 & Clean & 0.8753 & 0.8757 (+0.0004, p <0.001) & 0.8709 (-0.0044, p 0.008) & 527 & 8.2 \\
+DAR-UNet s0 & S3, mean of 6 & 0.7808 & 0.7814 (+0.0006, p <0.001) & 0.7822 (+0.0014, p 0.004) & 2,373 & 12.6 \\
+SwinUNETR s0 & Clean & 0.8749 & 0.8758 (+0.0010, p <0.001) & 0.8690 (-0.0059, p 0.002) & 537 & 15.1 \\
+SwinUNETR s0 & S3, mean of 6 & 0.7949 & 0.7969 (+0.0019, p <0.001) & 0.7970 (+0.0020, p 0.008) & 3,697 & 32.4 \\
+DAR-UNet s1 & Clean & 0.8726 & 0.8729 (+0.0003, p <0.001) & 0.8670 (-0.0056, p 0.013) & 471 & 7.1 \\
+DAR-UNet s1 & S3, mean of 6 & 0.7715 & 0.7721 (+0.0006, p <0.001) & 0.7740 (+0.0025, p 0.001) & 3,055 & 14.1 \\
+DAR-UNet s2 & Clean & 0.8770 & 0.8775 (+0.0005, p <0.001) & 0.8730 (-0.0040, p 0.006) & 592 & 8.7 \\
+DAR-UNet s2 & S3, mean of 6 & 0.7749 & 0.7755 (+0.0007, p <0.001) & 0.7754 (+0.0005, p 0.003) & 2,653 & 14.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

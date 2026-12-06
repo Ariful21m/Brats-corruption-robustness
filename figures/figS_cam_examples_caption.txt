@@ -1,0 +1,1 @@
+Grad-CAM and Layer-CAM at the bottleneck of each seed-0 model for test patient 208, on clean data and at Noise S3 (Scenario A). Maps normalized to [0, 1]; yellow outline: ground truth.

@@ -1,0 +1,20 @@
+[darunet_noaspp s0] epoch 1/20 loss 1.4320 | val WT 0.8838 TC 0.7623 ET 0.6243 | best 0.8838 | 9.4 min
+[darunet_noaspp s0] epoch 2/20 loss 0.5029 | val WT 0.9060 TC 0.8106 ET 0.7731 | best 0.9060 | 7.4 min
+[darunet_noaspp s0] epoch 3/20 loss 0.3227 | val WT 0.9109 TC 0.8248 ET 0.8199 | best 0.9109 | 7.3 min
+[darunet_noaspp s0] epoch 4/20 loss 0.2823 | val WT 0.9160 TC 0.8494 ET 0.7820 | best 0.9160 | 7.2 min
+[darunet_noaspp s0] epoch 5/20 loss 0.2574 | val WT 0.9151 TC 0.8305 ET 0.7868 | best 0.9160 | 7.2 min
+[darunet_noaspp s0] epoch 6/20 loss 0.2429 | val WT 0.9188 TC 0.8489 ET 0.7898 | best 0.9188 | 7.2 min
+[darunet_noaspp s0] epoch 7/20 loss 0.2285 | val WT 0.9188 TC 0.8383 ET 0.7995 | best 0.9188 | 7.1 min
+[darunet_noaspp s0] epoch 8/20 loss 0.2220 | val WT 0.9180 TC 0.8392 ET 0.8167 | best 0.9188 | 7.2 min
+[darunet_noaspp s0] epoch 9/20 loss 0.2130 | val WT 0.9213 TC 0.8466 ET 0.8140 | best 0.9213 | 7.2 min
+[darunet_noaspp s0] epoch 10/20 loss 0.2059 | val WT 0.9192 TC 0.8433 ET 0.7841 | best 0.9213 | 7.2 min
+[darunet_noaspp s0] epoch 11/20 loss 0.1973 | val WT 0.9201 TC 0.8425 ET 0.8133 | best 0.9213 | 7.1 min
+[darunet_noaspp s0] epoch 12/20 loss 0.1927 | val WT 0.9223 TC 0.8478 ET 0.8145 | best 0.9223 | 6.9 min
+[darunet_noaspp s0] epoch 13/20 loss 0.1890 | val WT 0.9227 TC 0.8475 ET 0.8141 | best 0.9227 | 7.2 min
+[darunet_noaspp s0] epoch 14/20 loss 0.1831 | val WT 0.9234 TC 0.8511 ET 0.7890 | best 0.9234 | 7.0 min
+[darunet_noaspp s0] epoch 15/20 loss 0.1806 | val WT 0.9222 TC 0.8446 ET 0.8121 | best 0.9234 | 7.0 min
+[darunet_noaspp s0] epoch 16/20 loss 0.1785 | val WT 0.9231 TC 0.8486 ET 0.8142 | best 0.9234 | 7.2 min
+[darunet_noaspp s0] epoch 17/20 loss 0.1769 | val WT 0.9226 TC 0.8460 ET 0.8128 | best 0.9234 | 7.1 min
+[darunet_noaspp s0] epoch 18/20 loss 0.1750 | val WT 0.9227 TC 0.8465 ET 0.8149 | best 0.9234 | 7.1 min
+[darunet_noaspp s0] epoch 19/20 loss 0.1752 | val WT 0.9228 TC 0.8457 ET 0.8142 | best 0.9234 | 7.1 min
+finished /kaggle/working/runs/darunet_noaspp_s0 best val WT 0.9234

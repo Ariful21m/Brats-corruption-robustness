@@ -1,0 +1,40 @@
+\begin{table}[t]
+\centering
+\caption{Bridge to Phase 3: Dice of the four original checkpoints as published and re-run in Scenarios B and A, and of the retrained models. Attention U-Net and ResUNet use Phase 3's logit > 0.5 rule for the original checkpoints; retrained models: three seeds, Scenario A.}
+\label{tab:tabS_phase3_bridge}
+\small
+\begin{tabular}{l l l l l l}
+\toprule
+Condition & Architecture & Phase 3 manuscript & Original checkpoint, Scenario B (whole image) & Original checkpoint, Scenario A (brain only) & Retrained, 3 seeds, Scenario A \\
+\midrule
+Clean & U-Net & 0.866 & 0.866 & 0.866 & 0.873 \\
+Clean & Attention U-Net & 0.864 & 0.864 & 0.864 & 0.878 \\
+Clean & ResUNet & 0.844 & 0.844 & 0.844 & 0.867 \\
+Clean & DAR-UNet & 0.850 & 0.850 & 0.850 & 0.875 \\
+Noise S3 & U-Net & 0.849 & 0.848 & 0.836 & 0.843 \\
+Noise S3 & Attention U-Net & 0.831 & 0.830 & 0.831 & 0.843 \\
+Noise S3 & ResUNet & 0.822 & 0.821 & 0.822 & 0.826 \\
+Noise S3 & DAR-UNet & 0.616 & 0.616 & 0.828 & 0.847 \\
+Motion S3 & U-Net & 0.797 & 0.831 & 0.836 & 0.848 \\
+Motion S3 & Attention U-Net & 0.806 & 0.824 & 0.832 & 0.851 \\
+Motion S3 & ResUNet & 0.779 & 0.802 & 0.812 & 0.847 \\
+Motion S3 & DAR-UNet & 0.779 & 0.793 & 0.804 & 0.854 \\
+Bias S3 & U-Net & 0.783 & 0.749 & 0.788 & 0.817 \\
+Bias S3 & Attention U-Net & 0.784 & 0.777 & 0.783 & 0.818 \\
+Bias S3 & ResUNet & 0.743 & 0.756 & 0.758 & 0.811 \\
+Bias S3 & DAR-UNet & 0.803 & 0.728 & 0.792 & 0.818 \\
+Gamma S3 & U-Net & 0.794 & 0.568 & 0.683 & 0.736 \\
+Gamma S3 & Attention U-Net & 0.816 & 0.602 & 0.659 & 0.738 \\
+Gamma S3 & ResUNet & 0.780 & 0.557 & 0.669 & 0.673 \\
+Gamma S3 & DAR-UNet & 0.774 & 0.530 & 0.663 & 0.751 \\
+Resolution S3 & U-Net & 0.820 & 0.820 & 0.825 & 0.825 \\
+Resolution S3 & Attention U-Net & 0.784 & 0.784 & 0.792 & 0.828 \\
+Resolution S3 & ResUNet & 0.784 & 0.784 & 0.790 & 0.825 \\
+Resolution S3 & DAR-UNet & 0.721 & 0.721 & 0.730 & 0.830 \\
+Combined S3 & U-Net & 0.550 & 0.283 & 0.538 & 0.572 \\
+Combined S3 & Attention U-Net & 0.536 & 0.297 & 0.496 & 0.576 \\
+Combined S3 & ResUNet & 0.495 & 0.320 & 0.507 & 0.522 \\
+Combined S3 & DAR-UNet & 0.452 & 0.222 & 0.436 & 0.554 \\
+\bottomrule
+\end{tabular}
+\end{table}

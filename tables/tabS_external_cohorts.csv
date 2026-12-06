@@ -1,0 +1,4 @@
+Rule,BraTS 2021 cases,Same patient as BraTS 2020,Distinct BraTS 2020 cases matched,BraTS 2021 retained,BraTS-Africa retained
+primary (r > 0.90 or Dice > 0.85),1251,365,364,886,95
+r only (r > 0.90),1251,358,358,893,95
+strict (r > 0.75 or Dice > 0.75),1251,423,366,828,95

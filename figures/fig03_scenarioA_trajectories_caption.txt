@@ -1,0 +1,1 @@
+Whole-tumor Dice of the five architectures by corruption and severity in Scenario A (mean and 95% CI over 74 test patients; thin lines: single seeds).

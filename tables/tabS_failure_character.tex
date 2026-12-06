@@ -1,0 +1,47 @@
+\begin{table}[t]
+\centering
+\caption{Error profile in Scenario A: sensitivity, precision, false positives and false negatives on clean data and at S3. Per-patient means over seeds, then mean over 74 patients; FP on tumor-free slices: false positives inside the brain on slices without tumor.}
+\label{tab:tabS_failure_character}
+\small
+\begin{tabular}{l l l l l l l l l l}
+\toprule
+Condition & Architecture & Sensitivity & Precision & FP voxels & FP on tumor-free slices & FP outside brain & FN voxels & Volume error (median) & HD95 (mm) \\
+\midrule
+Clean & U-Net & 0.854 & 0.919 & 6,526 & 342 & 0.8 & 10,336 & 0.080 & 12.5 \\
+Clean & Attention U-Net & 0.861 & 0.921 & 6,662 & 331 & 1.0 & 9,780 & 0.084 & 13.0 \\
+Clean & ResUNet & 0.842 & 0.920 & 5,856 & 289 & 0.1 & 10,635 & 0.094 & 11.7 \\
+Clean & DAR-UNet & 0.858 & 0.924 & 6,656 & 312 & 4.5 & 9,895 & 0.073 & 12.2 \\
+Clean & SwinUNETR & 0.841 & 0.933 & 5,765 & 224 & 6.0 & 11,313 & 0.079 & 10.6 \\
+Noise S3 & U-Net & 0.789 & 0.942 & 4,021 & 154 & 0.7 & 16,126 & 0.131 & 11.1 \\
+Noise S3 & Attention U-Net & 0.784 & 0.955 & 3,497 & 164 & 0.8 & 16,484 & 0.125 & 10.2 \\
+Noise S3 & ResUNet & 0.763 & 0.947 & 3,153 & 156 & 0.1 & 17,968 & 0.159 & 12.0 \\
+Noise S3 & DAR-UNet & 0.805 & 0.941 & 4,668 & 217 & 4.5 & 14,661 & 0.089 & 11.1 \\
+Noise S3 & SwinUNETR & 0.809 & 0.940 & 4,584 & 197 & 133.7 & 14,362 & 0.100 & 16.6 \\
+Motion S3 & U-Net & 0.860 & 0.861 & 11,844 & 916 & 0.7 & 10,023 & 0.101 & 22.6 \\
+Motion S3 & Attention U-Net & 0.868 & 0.857 & 12,538 & 901 & 0.9 & 9,337 & 0.112 & 22.5 \\
+Motion S3 & ResUNet & 0.860 & 0.862 & 11,942 & 764 & 0.1 & 9,526 & 0.104 & 18.3 \\
+Motion S3 & DAR-UNet & 0.870 & 0.864 & 12,094 & 797 & 0.8 & 9,102 & 0.105 & 16.1 \\
+Motion S3 & SwinUNETR & 0.856 & 0.877 & 10,533 & 512 & 13.2 & 10,345 & 0.092 & 17.9 \\
+Bias S3 & U-Net & 0.795 & 0.896 & 9,018 & 913 & 1.0 & 15,638 & 0.143 & 20.9 \\
+Bias S3 & Attention U-Net & 0.790 & 0.909 & 7,976 & 678 & 1.4 & 15,696 & 0.130 & 18.0 \\
+Bias S3 & ResUNet & 0.779 & 0.913 & 7,006 & 378 & 0.2 & 16,242 & 0.136 & 17.8 \\
+Bias S3 & DAR-UNet & 0.782 & 0.904 & 6,514 & 690 & 11.4 & 16,665 & 0.138 & 18.4 \\
+Bias S3 & SwinUNETR & 0.798 & 0.871 & 10,712 & 1,821 & 7.7 & 15,868 & 0.142 & 24.4 \\
+Gamma S3 & U-Net & 0.693 & 0.882 & 9,622 & 673 & 0.4 & 29,515 & 0.262 & 20.8 \\
+Gamma S3 & Attention U-Net & 0.697 & 0.895 & 9,009 & 559 & 0.5 & 30,367 & 0.256 & 19.1 \\
+Gamma S3 & ResUNet & 0.609 & 0.893 & 6,773 & 346 & 0.1 & 37,768 & 0.369 & 20.5 \\
+Gamma S3 & DAR-UNet & 0.689 & 0.908 & 5,871 & 533 & 0.1 & 28,756 & 0.268 & 19.7 \\
+Gamma S3 & SwinUNETR & 0.749 & 0.873 & 9,067 & 985 & 31.7 & 23,417 & 0.192 & 24.9 \\
+Resolution S3 & U-Net & 0.874 & 0.810 & 16,811 & 3,418 & 0.4 & 8,989 & 0.134 & 29.9 \\
+Resolution S3 & Attention U-Net & 0.883 & 0.804 & 17,232 & 3,314 & 0.5 & 8,342 & 0.142 & 33.6 \\
+Resolution S3 & ResUNet & 0.875 & 0.813 & 16,762 & 2,970 & 0.1 & 8,600 & 0.129 & 28.0 \\
+Resolution S3 & DAR-UNet & 0.888 & 0.809 & 17,112 & 2,830 & 0.1 & 7,899 & 0.132 & 28.7 \\
+Resolution S3 & SwinUNETR & 0.870 & 0.867 & 11,464 & 612 & 6.0 & 9,251 & 0.103 & 19.7 \\
+Combined S3 & U-Net & 0.595 & 0.660 & 22,968 & 6,243 & 0.3 & 40,489 & 0.404 & 45.8 \\
+Combined S3 & Attention U-Net & 0.612 & 0.655 & 24,922 & 6,200 & 0.6 & 38,819 & 0.435 & 47.3 \\
+Combined S3 & ResUNet & 0.534 & 0.661 & 18,689 & 3,456 & 0.1 & 45,785 & 0.411 & 46.0 \\
+Combined S3 & DAR-UNet & 0.587 & 0.632 & 24,122 & 7,317 & 0.3 & 42,087 & 0.442 & 47.8 \\
+Combined S3 & SwinUNETR & 0.671 & 0.595 & 60,202 & 15,811 & 497.3 & 33,987 & 0.494 & 59.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,5 @@
+resumed at epoch 18
+[unet s1] epoch 18/20 loss 0.0694 | val WT 0.9215 TC 0.8378 ET 0.8055 | best 0.9219 | 12.4 min
+[unet s1] epoch 19/20 loss 0.0685 | val WT 0.9216 TC 0.8389 ET 0.7799 | best 0.9219 | 5.6 min
+[unet s1] epoch 20/20 loss 0.0690 | val WT 0.9216 TC 0.8387 ET 0.8053 | best 0.9219 | 5.2 min
+finished /kaggle/working/runs/unet_s1 best val WT 0.9219

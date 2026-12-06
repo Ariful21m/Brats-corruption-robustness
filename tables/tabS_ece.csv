@@ -1,0 +1,11 @@
+Scenario,Architecture,Clean,Noise S3,Motion S3,Bias S3,Gamma S3,Resolution S3,Combined S3
+Scenario A (brain only),U-Net,0.171,0.213,0.199,0.236,0.330,0.217,0.419
+Scenario A (brain only),Attention U-Net,0.163,0.213,0.192,0.235,0.326,0.211,0.409
+Scenario A (brain only),ResUNet,0.167,0.229,0.185,0.236,0.395,0.206,0.487
+Scenario A (brain only),DAR-UNet,0.167,0.200,0.192,0.234,0.323,0.215,0.453
+Scenario A (brain only),SwinUNETR,0.166,0.181,0.182,0.225,0.271,0.183,0.430
+Scenario B (whole image),U-Net,0.171,0.197,0.202,0.323,0.429,0.218,0.573
+Scenario B (whole image),Attention U-Net,0.163,0.194,0.193,0.248,0.311,0.212,0.456
+Scenario B (whole image),ResUNet,0.167,0.242,0.189,0.307,0.561,0.206,0.598
+Scenario B (whole image),DAR-UNet,0.167,0.166,0.194,0.278,0.383,0.218,0.581
+Scenario B (whole image),SwinUNETR,0.166,0.124,0.144,0.223,0.362,0.182,0.477

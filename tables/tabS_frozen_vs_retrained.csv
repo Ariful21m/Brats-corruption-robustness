@@ -1,0 +1,5 @@
+Scenario,Component,Sign agreement (7 conditions),Spearman rho,p,Mean Δ frozen,Mean Δ retrained
+Scenario A (brain only),ASPP,2,0.29,0.535,-0.2069,0.0061
+Scenario A (brain only),CBAM,5,-0.21,0.645,-0.1512,-0.0051
+Scenario B (whole image),ASPP,2,0.36,0.432,-0.192,0.0342
+Scenario B (whole image),CBAM,6,-0.86,0.014,-0.1353,-0.0257

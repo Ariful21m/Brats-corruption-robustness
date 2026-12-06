@@ -1,0 +1,41 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795534403.949706     131 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+15:33:25 part 1: 37 patients | models [('attunet', 0), ('darunet', 0), ('darunet', 1), ('darunet', 2), ('resunet', 0), ('swinunetr', 0), ('unet', 0)] | DAR dropout layers 9
+15:41:40 part 1: patient 130 done (1/37) in 495 s
+15:49:34 part 1: patient 79 done (2/37) in 474 s
+15:57:31 part 1: patient 316 done (3/37) in 478 s
+16:05:33 part 1: patient 208 done (4/37) in 482 s
+16:13:22 part 1: patient 214 done (5/37) in 469 s
+16:21:24 part 1: patient 136 done (6/37) in 482 s
+16:29:33 part 1: patient 150 done (7/37) in 490 s
+16:37:25 part 1: patient 351 done (8/37) in 472 s
+16:45:26 part 1: patient 309 done (9/37) in 481 s
+16:53:29 part 1: patient 192 done (10/37) in 483 s
+17:01:29 part 1: patient 263 done (11/37) in 480 s
+17:09:30 part 1: patient 314 done (12/37) in 480 s
+17:17:34 part 1: patient 224 done (13/37) in 484 s
+17:25:30 part 1: patient 276 done (14/37) in 476 s
+17:33:30 part 1: patient 97 done (15/37) in 479 s
+17:41:23 part 1: patient 199 done (16/37) in 473 s
+17:49:29 part 1: patient 89 done (17/37) in 486 s
+17:57:28 part 1: patient 203 done (18/37) in 479 s
+18:05:32 part 1: patient 120 done (19/37) in 484 s
+18:13:35 part 1: patient 25 done (20/37) in 483 s
+18:21:36 part 1: patient 369 done (21/37) in 481 s
+18:29:36 part 1: patient 299 done (22/37) in 480 s
+18:37:36 part 1: patient 212 done (23/37) in 480 s
+18:45:37 part 1: patient 151 done (24/37) in 481 s
+18:53:32 part 1: patient 141 done (25/37) in 475 s
+19:01:39 part 1: patient 231 done (26/37) in 488 s
+19:09:51 part 1: patient 298 done (27/37) in 492 s
+19:17:58 part 1: patient 75 done (28/37) in 487 s
+19:26:03 part 1: patient 103 done (29/37) in 485 s
+19:34:08 part 1: patient 170 done (30/37) in 485 s
+19:42:11 part 1: patient 46 done (31/37) in 482 s
+19:50:10 part 1: patient 142 done (32/37) in 479 s
+19:58:14 part 1: patient 167 done (33/37) in 485 s
+20:06:25 part 1: patient 60 done (34/37) in 490 s
+20:14:49 part 1: patient 175 done (35/37) in 505 s
+20:23:19 part 1: patient 277 done (36/37) in 509 s
+20:30:35 part 1: patient 364 done (37/37) in 437 s
+20:30:35 MAIN PART 1 DONE

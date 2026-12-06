@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{External validation: Dice, boundary error and calibration of each architecture on each cohort. Primary overlap rule; per case averaged over three seeds.}
+\label{tab:tabS_external_performance}
+\small
+\begin{tabular}{l l l l l l l l l}
+\toprule
+Cohort & n & Architecture & Dice WT [95\% CI] & Dice TC & Dice ET & HD95 (mm) & ECE & Ensemble Dice \\
+\midrule
+BraTS 2020 test (clean) & 74 & U-Net & 0.8728 [0.8403, 0.8987] &  &  &  &  &  \\
+BraTS 2020 test (clean) & 74 & Attention U-Net & 0.8780 [0.8488, 0.9024] &  &  &  &  &  \\
+BraTS 2020 test (clean) & 74 & ResUNet & 0.8672 [0.8280, 0.8980] &  &  &  &  &  \\
+BraTS 2020 test (clean) & 74 & DAR-UNet & 0.8750 [0.8429, 0.9019] &  &  &  &  &  \\
+BraTS 2020 test (clean) & 74 & SwinUNETR & 0.8725 [0.8435, 0.8973] &  &  &  &  &  \\
+BraTS 2021 (new cases) & 886 & U-Net & 0.8925 [0.8849, 0.8999] & 0.871 $\pm$ 0.177 & 0.852 $\pm$ 0.170 & 19.0 $\pm$ 22.5 & 0.137 & 0.9002 \\
+BraTS 2021 (new cases) & 886 & Attention U-Net & 0.8905 [0.8827, 0.8979] & 0.881 $\pm$ 0.169 & 0.860 $\pm$ 0.166 & 22.5 $\pm$ 25.4 & 0.134 & 0.8985 \\
+BraTS 2021 (new cases) & 886 & ResUNet & 0.8910 [0.8829, 0.8988] & 0.868 $\pm$ 0.179 & 0.846 $\pm$ 0.176 & 16.8 $\pm$ 21.7 & 0.128 & 0.8968 \\
+BraTS 2021 (new cases) & 886 & DAR-UNet & 0.8919 [0.8839, 0.8994] & 0.879 $\pm$ 0.173 & 0.855 $\pm$ 0.172 & 18.6 $\pm$ 22.5 & 0.132 & 0.8976 \\
+BraTS 2021 (new cases) & 886 & SwinUNETR & 0.8851 [0.8766, 0.8932] & 0.857 $\pm$ 0.184 & 0.835 $\pm$ 0.179 & 16.5 $\pm$ 20.1 & 0.141 & 0.8933 \\
+BraTS-Africa (glioma) & 95 & U-Net & 0.8653 [0.8364, 0.8893] & 0.711 $\pm$ 0.252 & 0.663 $\pm$ 0.207 & 24.2 $\pm$ 20.2 & 0.179 & 0.8743 \\
+BraTS-Africa (glioma) & 95 & Attention U-Net & 0.8625 [0.8344, 0.8855] & 0.723 $\pm$ 0.249 & 0.678 $\pm$ 0.201 & 29.0 $\pm$ 19.9 & 0.177 & 0.8710 \\
+BraTS-Africa (glioma) & 95 & ResUNet & 0.8586 [0.8274, 0.8852] & 0.708 $\pm$ 0.250 & 0.678 $\pm$ 0.203 & 20.2 $\pm$ 18.3 & 0.175 & 0.8645 \\
+BraTS-Africa (glioma) & 95 & DAR-UNet & 0.8619 [0.8303, 0.8884] & 0.711 $\pm$ 0.258 & 0.691 $\pm$ 0.215 & 21.9 $\pm$ 20.9 & 0.179 & 0.8659 \\
+BraTS-Africa (glioma) & 95 & SwinUNETR & 0.8318 [0.7901, 0.8682] & 0.650 $\pm$ 0.273 & 0.634 $\pm$ 0.231 & 18.9 $\pm$ 19.5 & 0.199 & 0.8408 \\
+\bottomrule
+\end{tabular}
+\end{table}

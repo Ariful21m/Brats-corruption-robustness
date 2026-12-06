@@ -1,0 +1,19 @@
+[darunet s1] epoch 1/20 loss 1.4462 | val WT 0.8503 TC 0.7332 ET 0.6583 | best 0.8503 | 7.5 min
+[darunet s1] epoch 2/20 loss 0.5462 | val WT 0.9000 TC 0.8119 ET 0.7826 | best 0.9000 | 7.7 min
+[darunet s1] epoch 3/20 loss 0.3304 | val WT 0.9117 TC 0.8322 ET 0.7991 | best 0.9117 | 7.7 min
+[darunet s1] epoch 4/20 loss 0.2873 | val WT 0.9181 TC 0.8399 ET 0.8013 | best 0.9181 | 7.6 min
+[darunet s1] epoch 5/20 loss 0.2659 | val WT 0.9148 TC 0.8350 ET 0.8054 | best 0.9181 | 7.6 min
+[darunet s1] epoch 6/20 loss 0.2497 | val WT 0.9164 TC 0.8509 ET 0.7999 | best 0.9181 | 7.7 min
+[darunet s1] epoch 7/20 loss 0.2365 | val WT 0.9185 TC 0.8625 ET 0.7744 | best 0.9185 | 7.7 min
+[darunet s1] epoch 8/20 loss 0.2272 | val WT 0.9204 TC 0.8485 ET 0.7955 | best 0.9204 | 7.7 min
+[darunet s1] epoch 9/20 loss 0.2181 | val WT 0.9198 TC 0.8490 ET 0.8010 | best 0.9204 | 7.7 min
+[darunet s1] epoch 10/20 loss 0.2128 | val WT 0.9209 TC 0.8408 ET 0.8020 | best 0.9209 | 7.7 min
+[darunet s1] epoch 11/20 loss 0.2028 | val WT 0.9225 TC 0.8500 ET 0.8119 | best 0.9225 | 7.7 min
+[darunet s1] epoch 12/20 loss 0.2000 | val WT 0.9226 TC 0.8493 ET 0.8108 | best 0.9226 | 7.7 min
+[darunet s1] epoch 13/20 loss 0.1952 | val WT 0.9231 TC 0.8516 ET 0.8089 | best 0.9231 | 7.7 min
+[darunet s1] epoch 14/20 loss 0.1887 | val WT 0.9212 TC 0.8493 ET 0.8047 | best 0.9231 | 7.6 min
+[darunet s1] epoch 15/20 loss 0.1875 | val WT 0.9220 TC 0.8500 ET 0.8050 | best 0.9231 | 7.7 min
+[darunet s1] epoch 16/20 loss 0.1851 | val WT 0.9223 TC 0.8502 ET 0.8071 | best 0.9231 | 7.7 min
+[darunet s1] epoch 17/20 loss 0.1817 | val WT 0.9227 TC 0.8493 ET 0.8047 | best 0.9231 | 7.7 min
+[darunet s1] epoch 18/20 loss 0.1810 | val WT 0.9228 TC 0.8476 ET 0.8080 | best 0.9231 | 7.7 min
+finished /kaggle/working/runs/darunet_s1 best val WT 0.9231

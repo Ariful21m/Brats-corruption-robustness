@@ -1,0 +1,47 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795631427.028212     262 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+models loaded: [('attunet', 'v1'), ('darunet', 'v1'), ('resunet', 'v1'), ('unet', 'v1')]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795631484.857613     306 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795631486.098901     326 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+get_mempolicy: Operation not permitted
+get_mempolicy: Operation not permitted
+[v1 part1] patient 130 done in 1.9 min
+[v1 part1] patient 79 done in 1.4 min
+[v1 part1] patient 316 done in 1.6 min
+[v1 part1] patient 208 done in 1.5 min
+[v1 part1] patient 214 done in 1.4 min
+[v1 part1] patient 136 done in 1.6 min
+[v1 part1] patient 150 done in 1.4 min
+[v1 part1] patient 351 done in 1.5 min
+[v1 part1] patient 309 done in 1.4 min
+[v1 part1] patient 192 done in 1.4 min
+[v1 part1] patient 263 done in 1.4 min
+[v1 part1] patient 314 done in 1.4 min
+[v1 part1] patient 224 done in 1.4 min
+[v1 part1] patient 276 done in 1.4 min
+[v1 part1] patient 97 done in 1.4 min
+[v1 part1] patient 199 done in 1.5 min
+[v1 part1] patient 89 done in 1.5 min
+[v1 part1] patient 203 done in 1.4 min
+[v1 part1] patient 120 done in 1.5 min
+[v1 part1] patient 25 done in 1.4 min
+[v1 part1] patient 369 done in 1.6 min
+[v1 part1] patient 299 done in 1.4 min
+[v1 part1] patient 212 done in 1.5 min
+[v1 part1] patient 151 done in 1.5 min
+[v1 part1] patient 141 done in 1.3 min
+[v1 part1] patient 231 done in 1.4 min
+[v1 part1] patient 298 done in 1.5 min
+[v1 part1] patient 75 done in 1.5 min
+[v1 part1] patient 103 done in 1.4 min
+[v1 part1] patient 170 done in 1.4 min
+[v1 part1] patient 46 done in 1.4 min
+[v1 part1] patient 142 done in 1.4 min
+[v1 part1] patient 167 done in 1.4 min
+[v1 part1] patient 60 done in 1.4 min
+[v1 part1] patient 175 done in 1.4 min
+[v1 part1] patient 277 done in 1.5 min
+[v1 part1] patient 364 done in 1.3 min
+ALL DONE /kaggle/working/outputs/eval_v21/rows_v1_part1.csv

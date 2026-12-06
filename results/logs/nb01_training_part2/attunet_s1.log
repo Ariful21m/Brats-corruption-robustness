@@ -1,0 +1,19 @@
+[attunet s1] epoch 1/20 loss 0.9505 | val WT 0.8977 TC 0.7782 ET 0.6812 | best 0.8977 | 12.8 min
+[attunet s1] epoch 2/20 loss 0.2462 | val WT 0.8998 TC 0.7919 ET 0.7485 | best 0.8998 | 12.9 min
+[attunet s1] epoch 3/20 loss 0.1507 | val WT 0.8956 TC 0.8261 ET 0.7782 | best 0.8998 | 12.8 min
+[attunet s1] epoch 4/20 loss 0.1288 | val WT 0.9168 TC 0.8373 ET 0.8028 | best 0.9168 | 12.9 min
+[attunet s1] epoch 5/20 loss 0.1198 | val WT 0.9160 TC 0.8308 ET 0.8094 | best 0.9168 | 12.9 min
+[attunet s1] epoch 6/20 loss 0.1122 | val WT 0.9181 TC 0.8320 ET 0.8060 | best 0.9181 | 12.9 min
+[attunet s1] epoch 7/20 loss 0.1062 | val WT 0.9185 TC 0.8411 ET 0.8159 | best 0.9185 | 12.8 min
+[attunet s1] epoch 8/20 loss 0.1018 | val WT 0.9169 TC 0.8428 ET 0.7889 | best 0.9185 | 12.9 min
+[attunet s1] epoch 9/20 loss 0.0973 | val WT 0.9194 TC 0.8441 ET 0.8168 | best 0.9194 | 12.9 min
+[attunet s1] epoch 10/20 loss 0.0940 | val WT 0.9200 TC 0.8360 ET 0.8070 | best 0.9200 | 13.0 min
+[attunet s1] epoch 11/20 loss 0.0889 | val WT 0.9219 TC 0.8551 ET 0.8153 | best 0.9219 | 13.0 min
+[attunet s1] epoch 12/20 loss 0.0871 | val WT 0.9196 TC 0.8475 ET 0.8122 | best 0.9219 | 13.0 min
+[attunet s1] epoch 13/20 loss 0.0841 | val WT 0.9220 TC 0.8449 ET 0.8153 | best 0.9220 | 12.9 min
+[attunet s1] epoch 14/20 loss 0.0796 | val WT 0.9176 TC 0.8469 ET 0.8021 | best 0.9220 | 12.9 min
+[attunet s1] epoch 15/20 loss 0.0786 | val WT 0.9210 TC 0.8519 ET 0.7854 | best 0.9220 | 13.0 min
+[attunet s1] epoch 16/20 loss 0.0765 | val WT 0.9213 TC 0.8477 ET 0.8150 | best 0.9220 | 13.0 min
+[attunet s1] epoch 17/20 loss 0.0742 | val WT 0.9208 TC 0.8499 ET 0.8079 | best 0.9220 | 13.0 min
+[attunet s1] epoch 18/20 loss 0.0733 | val WT 0.9211 TC 0.8514 ET 0.8088 | best 0.9220 | 13.0 min
+finished /kaggle/working/runs/attunet_s1 best val WT 0.922

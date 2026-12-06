@@ -1,0 +1,31 @@
+Corruption (S3),Architecture,Scenario,Dice,FP voxels,FP outside brain,FP tumor-free slices (in brain),Share of FP outside brain
+Noise,U-Net,Scenario B (whole image),0.846,5770,1,564,0.0%
+Noise,U-Net,Scenario A (brain only),0.843,4021,1,154,0.0%
+Noise,Attention U-Net,Scenario B (whole image),0.85,4223,1,297,0.0%
+Noise,Attention U-Net,Scenario A (brain only),0.843,3497,1,164,0.0%
+Noise,ResUNet,Scenario B (whole image),0.818,2772,0,149,0.0%
+Noise,ResUNet,Scenario A (brain only),0.826,3153,0,156,0.0%
+Noise,DAR-UNet,Scenario B (whole image),0.773,34966,15859,5353,45.4%
+Noise,DAR-UNet,Scenario A (brain only),0.847,4668,5,217,0.1%
+Noise,SwinUNETR,Scenario B (whole image),0.778,20217,13122,593,64.9%
+Noise,SwinUNETR,Scenario A (brain only),0.856,4584,134,197,2.9%
+Bias,U-Net,Scenario B (whole image),0.636,85153,76701,720,90.1%
+Bias,U-Net,Scenario A (brain only),0.817,9018,1,913,0.0%
+Bias,Attention U-Net,Scenario B (whole image),0.756,21427,13705,637,64.0%
+Bias,Attention U-Net,Scenario A (brain only),0.818,7976,1,678,0.0%
+Bias,ResUNet,Scenario B (whole image),0.697,44243,37465,342,84.7%
+Bias,ResUNet,Scenario A (brain only),0.811,7006,0,378,0.0%
+Bias,DAR-UNet,Scenario B (whole image),0.77,15913,9255,756,58.2%
+Bias,DAR-UNet,Scenario A (brain only),0.818,6514,11,690,0.2%
+Bias,SwinUNETR,Scenario B (whole image),0.644,61562,45408,5935,73.8%
+Bias,SwinUNETR,Scenario A (brain only),0.814,10712,8,1821,0.1%
+Gamma,U-Net,Scenario B (whole image),0.44,363298,354230,2481,97.5%
+Gamma,U-Net,Scenario A (brain only),0.735,9622,0,673,0.0%
+Gamma,Attention U-Net,Scenario B (whole image),0.617,33687,23839,3336,70.8%
+Gamma,Attention U-Net,Scenario A (brain only),0.738,9009,0,559,0.0%
+Gamma,ResUNet,Scenario B (whole image),0.426,367195,361877,904,98.6%
+Gamma,ResUNet,Scenario A (brain only),0.673,6773,0,346,0.0%
+Gamma,DAR-UNet,Scenario B (whole image),0.673,29779,135,20327,0.5%
+Gamma,DAR-UNet,Scenario A (brain only),0.751,5871,0,533,0.0%
+Gamma,SwinUNETR,Scenario B (whole image),0.546,134691,81070,35922,60.2%
+Gamma,SwinUNETR,Scenario A (brain only),0.778,9067,32,985,0.3%

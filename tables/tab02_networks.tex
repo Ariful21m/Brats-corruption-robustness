@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Networks compared: size, validation Dice, clean test Dice, run-to-run spread, boundary error and external Dice. Test Dice: whole tumor, 74 test patients, seed-averaged per patient (bootstrap 95\% CI); seed SD: SD of the three seed means; HD95: mean $\pm$ SD over patients; external: cases kept by the primary overlap rule (ablations not run externally).}
+\label{tab:tab02_networks}
+\small
+\begin{tabular}{l l l l l l l l}
+\toprule
+Network & Parameters (M) & Validation Dice, 3 seeds (min–max) & Test Dice, clean [95\% CI] & Seed SD & HD95 (mm) & BraTS 2021 & BraTS-Africa \\
+\midrule
+U-Net & 7.76 & 0.919–0.922 & 0.873 [0.840, 0.899] & 0.003 & 12.5 $\pm$ 14.5 & 0.893 & 0.865 \\
+Attention U-Net & 31.39 & 0.920–0.923 & 0.878 [0.849, 0.902] & 0.004 & 13.0 $\pm$ 14.3 & 0.891 & 0.862 \\
+ResUNet & 32.43 & 0.922–0.922 & 0.867 [0.828, 0.898] & 0.001 & 11.7 $\pm$ 15.2 & 0.891 & 0.859 \\
+DAR-UNet & 9.57 & 0.922–0.923 & 0.875 [0.843, 0.902] & 0.002 & 12.2 $\pm$ 17.2 & 0.892 & 0.862 \\
+SwinUNETR & 25.14 & 0.918–0.922 & 0.872 [0.844, 0.897] & 0.002 & 10.6 $\pm$ 13.5 & 0.885 & 0.832 \\
+DAR-UNet -ASPP & 8.13 & 0.921–0.924 & 0.874 [0.838, 0.902] & 0.001 & 10.0 $\pm$ 11.5 & – & – \\
+DAR-UNet -CBAM & 9.56 & 0.919–0.921 & 0.874 [0.838, 0.902] & 0.002 & 9.3 $\pm$ 11.1 & – & – \\
+\bottomrule
+\end{tabular}
+\end{table}

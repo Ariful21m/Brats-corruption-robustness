@@ -1,0 +1,16 @@
+[resunet s1] epoch 1/20 loss 0.2531 | val WT 0.8731 TC 0.7612 ET 0.7354 | best 0.8731 | 12.7 min
+[resunet s1] epoch 2/20 loss 0.1756 | val WT 0.8857 TC 0.7865 ET 0.7597 | best 0.8857 | 12.8 min
+[resunet s1] epoch 3/20 loss 0.1528 | val WT 0.8983 TC 0.8148 ET 0.7782 | best 0.8983 | 12.8 min
+[resunet s1] epoch 4/20 loss 0.1351 | val WT 0.9128 TC 0.8316 ET 0.7819 | best 0.9128 | 12.8 min
+[resunet s1] epoch 5/20 loss 0.1223 | val WT 0.9061 TC 0.8327 ET 0.7754 | best 0.9128 | 12.8 min
+[resunet s1] epoch 6/20 loss 0.1127 | val WT 0.9106 TC 0.8472 ET 0.8078 | best 0.9128 | 12.8 min
+[resunet s1] epoch 7/20 loss 0.1044 | val WT 0.9187 TC 0.8509 ET 0.8083 | best 0.9187 | 12.8 min
+[resunet s1] epoch 8/20 loss 0.0983 | val WT 0.9162 TC 0.8449 ET 0.7986 | best 0.9187 | 12.9 min
+[resunet s1] epoch 9/20 loss 0.0925 | val WT 0.9194 TC 0.8445 ET 0.7787 | best 0.9194 | 12.9 min
+[resunet s1] epoch 10/20 loss 0.0880 | val WT 0.9222 TC 0.8407 ET 0.7790 | best 0.9222 | 12.9 min
+[resunet s1] epoch 11/20 loss 0.0823 | val WT 0.9218 TC 0.8554 ET 0.8121 | best 0.9222 | 12.9 min
+[resunet s1] epoch 12/20 loss 0.0790 | val WT 0.9204 TC 0.8489 ET 0.8057 | best 0.9222 | 12.9 min
+[resunet s1] epoch 13/20 loss 0.0755 | val WT 0.9214 TC 0.8487 ET 0.8059 | best 0.9222 | 12.9 min
+[resunet s1] epoch 14/20 loss 0.0711 | val WT 0.9212 TC 0.8470 ET 0.8069 | best 0.9222 | 12.9 min
+[resunet s1] epoch 15/20 loss 0.0693 | val WT 0.9206 TC 0.8477 ET 0.8086 | best 0.9222 | 13.1 min
+finished /kaggle/working/runs/resunet_s1 best val WT 0.9222

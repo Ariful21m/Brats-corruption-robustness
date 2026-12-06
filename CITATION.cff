@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, these results or these weights, please cite the article below."
+title: "Brain tumor segmentation under MRI corruption: code, results and weights"
+type: software
+authors:
+  - family-names: "Islam"
+    given-names: "Ariful"
+  - family-names: "Laisa"
+    given-names: "Wafial Hasnat"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Ariful21m/Brats-corruption-robustness"
+preferred-citation:
+  type: article
+  title: "Evaluating Robustness of Brain Tumor Segmentation Networks Under MRI Corruption: Background and Training-Run Effects"
+  authors:
+    - family-names: "Islam"
+      given-names: "Ariful"
+    - family-names: "Laisa"
+      given-names: "Wafial Hasnat"
+    - family-names: "Islam"
+      given-names: "A.K.M. Muzahidul"
+    - family-names: "Biswas"
+      given-names: "Avijit"
+    - family-names: "Al Mamoon"
+      given-names: "Ishtiak"

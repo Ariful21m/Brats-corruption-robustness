@@ -1,0 +1,3 @@
+resumed at epoch 16
+[resunet s2] epoch 16/20 loss 0.0672 | val WT 0.9195 TC 0.8453 ET 0.7786 | best 0.9222 | 19.5 min
+finished /kaggle/working/runs/resunet_s2 best val WT 0.9222

@@ -1,0 +1,26 @@
+run,architecture,seed,best_epoch,best_val_wt_dice,zenodo_file,file,size_mb,sha256,trained_in
+attunet_s0,attunet,0,13,0.9204,weights_attunet.zip,weights/attunet_s0/best.pth,119.85,5a3271ede2bec4f30cbee15cac1833c0fdfccf73a54a9e171a5a45a55b27e9ce,part1/part2/part3
+attunet_s1,attunet,1,13,0.922,weights_attunet.zip,weights/attunet_s1/best.pth,119.85,c76317354dda2fbddff912b99ef0f38ab56544aea8a1b004ec8f0f1f8e3281e5,part2
+attunet_s2,attunet,2,11,0.9235,weights_attunet.zip,weights/attunet_s2/best.pth,119.85,2360ed9a3dbca98e81efb0cd4fbf6fd9ff3b72d0e9c5bd0f71651cac7784dc8b,part2
+darunet_noaspp_s0,darunet_noaspp,0,14,0.9234,weights_darunet_noaspp.zip,weights/darunet_noaspp_s0/best.pth,31.09,c5aa730a8c5a5bf1a2b8e93938a21201dac7bf59503178d901f6d2a1b6e9189b,part3
+darunet_noaspp_s1,darunet_noaspp,1,20,0.9212,weights_darunet_noaspp.zip,weights/darunet_noaspp_s1/best.pth,31.09,aeb0f447cfc04c7ce2ff0eb38a59bc07524a004b90a91d4d08f49fd7136e4fe7,part3
+darunet_noaspp_s2,darunet_noaspp,2,17,0.9239,weights_darunet_noaspp.zip,weights/darunet_noaspp_s2/best.pth,31.09,24bd22ae278a49ecf0dc8647cef87c8cf23836e958188e2f0cae629a7b50c9f3,part3
+darunet_nocbam_s0,darunet_nocbam,0,20,0.9211,weights_darunet_nocbam.zip,weights/darunet_nocbam_s0/best.pth,36.57,9d4ac60c28d347e331cef05957e2cb74ecf6aabdfe1102491bf10adc52363abb,part3
+darunet_nocbam_s1,darunet_nocbam,1,15,0.9205,weights_darunet_nocbam.zip,weights/darunet_nocbam_s1/best.pth,36.57,4b8e830839c8715177344f14d0774c93f322204ec23446966e781818ddd288d8,part3
+darunet_nocbam_s2,darunet_nocbam,2,8,0.9193,weights_darunet_nocbam.zip,weights/darunet_nocbam_s2/best.pth,36.57,19a3e192b35f23e44a6c441af8c4758ab57a496e307e4e15ed2b368a11e13da7,part3
+darunet_s0,darunet,0,20,0.9219,weights_darunet.zip,weights/darunet_s0/best.pth,36.62,0711f7364bcfa831c5767ecce6e83c50aa1aef2a63d671648e838707e9d4f8a2,part1/part2/part3
+darunet_s1,darunet,1,13,0.9231,weights_darunet.zip,weights/darunet_s1/best.pth,36.62,20e76899175d0b5f4924f18d08660b80fe7ea3cd9707ef956f9beefa34ab6c52,part1/part2/part3
+darunet_s2,darunet,2,12,0.9231,weights_darunet.zip,weights/darunet_s2/best.pth,36.62,4f2e1c0a942ea4b115c5d53a7ff15a0cf19b043fc9c5821871f84dcf38ba316e,part2
+resunet_s0,resunet,0,14,0.9217,weights_resunet.zip,weights/resunet_s0/best.pth,123.79,f25b0c96b27f2d98615b88ed86b837944a02da4e60dc8ff37c1266530dfc4491,part1/part2/part3
+resunet_s1,resunet,1,10,0.9222,weights_resunet.zip,weights/resunet_s1/best.pth,123.79,f2cc58f1a7bd6c1eb7c53dfe8ea1bc91d5b9332887ad1f335c1fabc4001516a1,part2
+resunet_s2,resunet,2,11,0.9222,weights_resunet.zip,weights/resunet_s2/best.pth,123.79,83893f7ee221ea038d8738d30129051fc0a11a5d02586ef202ad44f829b99a41,part2
+swinunetr_s0,swinunetr,0,14,0.9209,weights_swinunetr.zip,weights/swinunetr_s0/best.pth,96.11,17d469fc49884ff1e083cb8724d6012cb0dc96a5734a9d202429940cf1968536,part1/part2/part3
+swinunetr_s1,swinunetr,1,6,0.9218,weights_swinunetr.zip,weights/swinunetr_s1/best.pth,96.11,a3b021aa78abe7d985090a0ac41ab1b1fb240ed144061b4b1d33e5135a3e91c4,part2
+swinunetr_s2,swinunetr,2,5,0.918,weights_swinunetr.zip,weights/swinunetr_s2/best.pth,96.11,16673778e0afa9e18b05bb4434885c4041ae2b2813adeaf8295f97bccca54ea1,part3
+unet_s0,unet,0,14,0.9205,weights_unet.zip,weights/unet_s0/best.pth,29.67,73695e84e9234559a5013aea341c166df73d39e20916fa5c8f4a4dbacc6439d3,part1/part2/part3
+unet_s1,unet,1,15,0.9219,weights_unet.zip,weights/unet_s1/best.pth,29.67,ede037f67ac22911cd57aa65e2e8379ef839803498af29ce2cc5f7cbd008cbf1,part1/part2/part3
+unet_s2,unet,2,10,0.9193,weights_unet.zip,weights/unet_s2/best.pth,29.67,b0ced1abdb9a7d4a259ce01ea3ae73c40bad37135c6352fc3bcdebc439ef15d6,part2
+best_attention_unet,original Phase 1,,,,weights_original_phase1.zip,weights/original_phase1/best_attention_unet.pth,119.86,749de738bae9a500312e4cbe6d38652e394e5873885d67dcb17283ee766863fc,Phase 1
+best_darunet,original Phase 1,,,,weights_original_phase1.zip,weights/original_phase1/best_darunet.pth,36.63,fcc2bce5eaf4426dd8815a284e3fa41fb4ef7675c4ba6b30d1e3346c732c38d5,Phase 1
+best_resunet,original Phase 1,,,,weights_original_phase1.zip,weights/original_phase1/best_resunet.pth,123.8,f4ad416a5677685d57a29b46e1722a0b08171d5342d6f6756ac1d24dce28f2c2,Phase 1
+best_unet,original Phase 1,,,,weights_original_phase1.zip,weights/original_phase1/best_unet.pth,29.68,ad5c4eaf90169b0607db569afd98884a986f7982ac35ed53e3c90a72e3ee3886,Phase 1

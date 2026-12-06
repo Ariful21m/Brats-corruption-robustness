@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{The background intervention run by run: Dice difference between Scenarios B and A at S3. Wilcoxon signed-rank per run, Benjamini–Hochberg over 150 tests; Resolution barely changes a constant background and acts as a control.}
+\label{tab:tabS_background_intervention}
+\small
+\begin{tabular}{l l l l l}
+\toprule
+Corruption (S3) & Runs with B < A (q < 0.05) & Runs with B > A (q < 0.05) & Median $\Delta$ (B - A) & Largest loss (run) \\
+\midrule
+Noise & 13/25 & 6/25 & -0.003 & -0.408 (DAR-UNet -CBAM s0) \\
+Motion & 15/25 & 3/25 & -0.002 & -0.104 (SwinUNETR s0) \\
+Bias & 23/25 & 0/25 & -0.060 & -0.314 (U-Net s2) \\
+Gamma & 23/25 & 0/25 & -0.115 & -0.405 (U-Net s2) \\
+Resolution & 16/25 & 2/25 & -0.001 & -0.008 (Attention U-Net original) \\
+Combined & 25/25 & 0/25 & -0.255 & -0.358 (U-Net s2) \\
+\bottomrule
+\end{tabular}
+\end{table}

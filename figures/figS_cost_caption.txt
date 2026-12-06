@@ -1,0 +1,1 @@
+Inference time per slice against the mean whole-tumor Dice over the six S3 corruptions (Scenario A).

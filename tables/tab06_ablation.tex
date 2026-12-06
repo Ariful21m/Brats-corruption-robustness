@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Component ablation of DAR-UNet: bypassing a block in the trained network (frozen) versus retraining the network without it, in Scenarios A and B. $\Delta$ = Dice(variant) - Dice(intact DAR-UNet), seed-averaged over 74 patients; worse/better: S3 conditions with q < 0.05 (in brackets: also the same sign with p < 0.05 in all three seeds).}
+\label{tab:tab06_ablation}
+\small
+\begin{tabular}{l l l l l l l l l l}
+\toprule
+Component & Method & A: $\Delta$ clean & A: $\Delta$ at S3, range & A: S3 worse / better (q < 0.05, 3 seeds) & A: $\Delta$ Noise S3 & B: $\Delta$ clean & B: $\Delta$ at S3, range & B: S3 worse / better (q < 0.05, 3 seeds) & B: $\Delta$ Noise S3 \\
+\midrule
+ASPP & frozen: block bypassed at inference & -0.142 & -0.362 to -0.099 & 6 (6) / 0 (0) & -0.139 & -0.142 & -0.388 to -0.048 & 6 (5) / 0 (0) & -0.048 \\
+ASPP & retrained without the block & -0.001 & -0.000 to +0.029 & 0 (0) / 2 (1) & +0.001 & -0.001 & -0.000 to +0.096 & 0 (0) / 4 (2) & +0.077 \\
+CBAM & frozen: block bypassed at inference & -0.153 & -0.169 to -0.137 & 6 (6) / 0 (0) & -0.155 & -0.153 & -0.151 to -0.069 & 6 (5) / 0 (0) & -0.136 \\
+CBAM & retrained without the block & -0.001 & -0.016 to +0.004 & 2 (1) / 0 (0) & -0.014 & -0.001 & -0.125 to +0.003 & 4 (0) / 0 (0) & -0.125 \\
+\bottomrule
+\end{tabular}
+\end{table}

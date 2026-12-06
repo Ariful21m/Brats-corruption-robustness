@@ -1,0 +1,21 @@
+[darunet_noaspp s1] epoch 1/20 loss 1.3731 | val WT 0.8680 TC 0.7613 ET 0.6835 | best 0.8680 | 9.5 min
+[darunet_noaspp s1] epoch 2/20 loss 0.4716 | val WT 0.9067 TC 0.8117 ET 0.7683 | best 0.9067 | 7.3 min
+[darunet_noaspp s1] epoch 3/20 loss 0.3252 | val WT 0.9110 TC 0.8298 ET 0.7776 | best 0.9110 | 7.2 min
+[darunet_noaspp s1] epoch 4/20 loss 0.2846 | val WT 0.9145 TC 0.8258 ET 0.7817 | best 0.9145 | 7.2 min
+[darunet_noaspp s1] epoch 5/20 loss 0.2625 | val WT 0.9140 TC 0.8438 ET 0.8138 | best 0.9145 | 7.2 min
+[darunet_noaspp s1] epoch 6/20 loss 0.2453 | val WT 0.9194 TC 0.8407 ET 0.8001 | best 0.9194 | 7.2 min
+[darunet_noaspp s1] epoch 7/20 loss 0.2327 | val WT 0.9156 TC 0.8505 ET 0.7926 | best 0.9194 | 7.2 min
+[darunet_noaspp s1] epoch 8/20 loss 0.2222 | val WT 0.9168 TC 0.8373 ET 0.8096 | best 0.9194 | 7.2 min
+[darunet_noaspp s1] epoch 9/20 loss 0.2138 | val WT 0.9198 TC 0.8470 ET 0.8116 | best 0.9198 | 7.2 min
+[darunet_noaspp s1] epoch 10/20 loss 0.2071 | val WT 0.9194 TC 0.8442 ET 0.8221 | best 0.9198 | 7.2 min
+[darunet_noaspp s1] epoch 11/20 loss 0.1986 | val WT 0.9192 TC 0.8448 ET 0.8481 | best 0.9198 | 7.2 min
+[darunet_noaspp s1] epoch 12/20 loss 0.1953 | val WT 0.9189 TC 0.8530 ET 0.8530 | best 0.9198 | 7.1 min
+[darunet_noaspp s1] epoch 13/20 loss 0.1910 | val WT 0.9209 TC 0.8494 ET 0.8162 | best 0.9209 | 7.3 min
+[darunet_noaspp s1] epoch 14/20 loss 0.1841 | val WT 0.9204 TC 0.8429 ET 0.8459 | best 0.9209 | 7.1 min
+[darunet_noaspp s1] epoch 15/20 loss 0.1836 | val WT 0.9211 TC 0.8464 ET 0.8488 | best 0.9211 | 7.1 min
+[darunet_noaspp s1] epoch 16/20 loss 0.1804 | val WT 0.9209 TC 0.8473 ET 0.8492 | best 0.9211 | 7.2 min
+[darunet_noaspp s1] epoch 17/20 loss 0.1773 | val WT 0.9210 TC 0.8501 ET 0.8495 | best 0.9211 | 7.2 min
+[darunet_noaspp s1] epoch 18/20 loss 0.1765 | val WT 0.9210 TC 0.8501 ET 0.8221 | best 0.9211 | 7.1 min
+[darunet_noaspp s1] epoch 19/20 loss 0.1750 | val WT 0.9211 TC 0.8506 ET 0.8485 | best 0.9211 | 7.1 min
+[darunet_noaspp s1] epoch 20/20 loss 0.1763 | val WT 0.9212 TC 0.8494 ET 0.8215 | best 0.9212 | 7.3 min
+finished /kaggle/working/runs/darunet_noaspp_s1 best val WT 0.9212

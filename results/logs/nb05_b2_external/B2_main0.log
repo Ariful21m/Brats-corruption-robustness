@@ -1,0 +1,41 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795622078.912609      78 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+15:54:40 part 0: 37 patients | models [('attunet', 0), ('darunet', 0), ('darunet', 1), ('darunet', 2), ('resunet', 0), ('swinunetr', 0), ('unet', 0)] | DAR dropout layers 9
+16:01:24 part 0: patient 61 done (1/37) in 404 s
+16:07:50 part 0: patient 114 done (2/37) in 386 s
+16:15:27 part 0: patient 152 done (3/37) in 457 s
+16:22:28 part 0: patient 16 done (4/37) in 421 s
+16:30:14 part 0: patient 42 done (5/37) in 465 s
+16:38:07 part 0: patient 310 done (6/37) in 474 s
+16:45:59 part 0: patient 239 done (7/37) in 471 s
+16:53:46 part 0: patient 240 done (8/37) in 467 s
+17:01:32 part 0: patient 100 done (9/37) in 466 s
+17:09:24 part 0: patient 68 done (10/37) in 471 s
+17:17:13 part 0: patient 109 done (11/37) in 469 s
+17:24:48 part 0: patient 166 done (12/37) in 456 s
+17:31:40 part 0: patient 330 done (13/37) in 411 s
+17:38:32 part 0: patient 303 done (14/37) in 412 s
+17:45:25 part 0: patient 275 done (15/37) in 413 s
+17:52:16 part 0: patient 123 done (16/37) in 412 s
+17:59:09 part 0: patient 139 done (17/37) in 413 s
+18:06:01 part 0: patient 360 done (18/37) in 412 s
+18:12:55 part 0: patient 158 done (19/37) in 415 s
+18:19:52 part 0: patient 238 done (20/37) in 417 s
+18:26:45 part 0: patient 325 done (21/37) in 413 s
+18:33:35 part 0: patient 128 done (22/37) in 410 s
+18:40:42 part 0: patient 19 done (23/37) in 426 s
+18:47:32 part 0: patient 182 done (24/37) in 410 s
+18:54:02 part 0: patient 105 done (25/37) in 390 s
+19:00:31 part 0: patient 76 done (26/37) in 389 s
+19:07:07 part 0: patient 359 done (27/37) in 396 s
+19:13:42 part 0: patient 326 done (28/37) in 395 s
+19:20:12 part 0: patient 185 done (29/37) in 390 s
+19:26:45 part 0: patient 99 done (30/37) in 394 s
+19:33:17 part 0: patient 21 done (31/37) in 392 s
+19:39:52 part 0: patient 171 done (32/37) in 395 s
+19:46:26 part 0: patient 29 done (33/37) in 394 s
+19:53:03 part 0: patient 307 done (34/37) in 396 s
+19:59:39 part 0: patient 289 done (35/37) in 397 s
+20:06:16 part 0: patient 186 done (36/37) in 397 s
+20:12:43 part 0: patient 47 done (37/37) in 387 s
+20:12:43 MAIN PART 0 DONE

@@ -1,0 +1,47 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795609509.838987      77 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+models loaded: [('attunet', '0'), ('attunet', '1'), ('attunet', '2'), ('darunet', '0'), ('darunet', '1'), ('darunet', '2'), ('darunet_noaspp', '0'), ('darunet_noaspp', '1'), ('darunet_noaspp', '2'), ('darunet_nocbam', '0'), ('darunet_nocbam', '1'), ('darunet_nocbam', '2'), ('resunet', '0'), ('resunet', '1'), ('resunet', '2'), ('swinunetr', '0'), ('swinunetr', '1'), ('swinunetr', '2'), ('unet', '0'), ('unet', '1'), ('unet', '2')]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795609592.541103     119 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795609594.864011     133 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+get_mempolicy: Operation not permitted
+get_mempolicy: Operation not permitted
+[v2 part0] patient 61 done in 10.0 min
+[v2 part0] patient 114 done in 9.7 min
+[v2 part0] patient 152 done in 10.0 min
+[v2 part0] patient 16 done in 9.7 min
+[v2 part0] patient 42 done in 9.7 min
+[v2 part0] patient 310 done in 9.8 min
+[v2 part0] patient 239 done in 9.7 min
+[v2 part0] patient 240 done in 9.8 min
+[v2 part0] patient 100 done in 9.7 min
+[v2 part0] patient 68 done in 9.7 min
+[v2 part0] patient 109 done in 9.7 min
+[v2 part0] patient 166 done in 9.7 min
+[v2 part0] patient 330 done in 9.7 min
+[v2 part0] patient 303 done in 9.6 min
+[v2 part0] patient 275 done in 9.6 min
+[v2 part0] patient 123 done in 9.9 min
+[v2 part0] patient 139 done in 9.8 min
+[v2 part0] patient 360 done in 9.7 min
+[v2 part0] patient 158 done in 9.8 min
+[v2 part0] patient 238 done in 9.8 min
+[v2 part0] patient 325 done in 9.7 min
+[v2 part0] patient 128 done in 9.9 min
+[v2 part0] patient 19 done in 9.9 min
+[v2 part0] patient 182 done in 9.7 min
+[v2 part0] patient 105 done in 9.6 min
+[v2 part0] patient 76 done in 9.8 min
+[v2 part0] patient 359 done in 9.6 min
+[v2 part0] patient 326 done in 9.8 min
+[v2 part0] patient 185 done in 9.9 min
+[v2 part0] patient 99 done in 9.8 min
+[v2 part0] patient 21 done in 9.8 min
+[v2 part0] patient 171 done in 9.7 min
+[v2 part0] patient 29 done in 9.7 min
+[v2 part0] patient 307 done in 9.8 min
+[v2 part0] patient 289 done in 9.8 min
+[v2 part0] patient 186 done in 9.7 min
+[v2 part0] patient 47 done in 9.6 min
+ALL DONE /kaggle/working/outputs/eval_v21/rows_v2_part0.csv

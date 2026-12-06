@@ -1,0 +1,72 @@
+\begin{table}[t]
+\centering
+\caption{Change in foreground ECE from clean data to S3 for each architecture. One-sample Wilcoxon of $\Delta$ECE against 0; Benjamini–Hochberg over 30 tests within each scenario.}
+\label{tab:tabS_delta_ece_tests}
+\small
+\begin{tabular}{l l l l l l l}
+\toprule
+Scenario & Corruption (S3) & Architecture & $\Delta$ECE [95\% CI] & p & q (BH, 30) & Patients up / down \\
+\midrule
+Scenario A (brain only) & Noise & U-Net & +0.042 [+0.030, +0.054] & <0.001 & <0.001 & 62 / 12 \\
+Scenario A (brain only) & Motion & U-Net & +0.028 [+0.019, +0.036] & <0.001 & <0.001 & 63 / 11 \\
+Scenario A (brain only) & Bias & U-Net & +0.065 [+0.035, +0.099] & <0.001 & <0.001 & 54 / 20 \\
+Scenario A (brain only) & Gamma & U-Net & +0.158 [+0.121, +0.200] & <0.001 & <0.001 & 67 / 7 \\
+Scenario A (brain only) & Resolution & U-Net & +0.046 [+0.027, +0.064] & <0.001 & <0.001 & 62 / 12 \\
+Scenario A (brain only) & Combined & U-Net & +0.248 [+0.196, +0.303] & <0.001 & <0.001 & 70 / 4 \\
+Scenario A (brain only) & Noise & Attention U-Net & +0.050 [+0.036, +0.065] & <0.001 & <0.001 & 61 / 13 \\
+Scenario A (brain only) & Motion & Attention U-Net & +0.029 [+0.020, +0.037] & <0.001 & <0.001 & 59 / 15 \\
+Scenario A (brain only) & Bias & Attention U-Net & +0.072 [+0.042, +0.106] & <0.001 & <0.001 & 56 / 18 \\
+Scenario A (brain only) & Gamma & Attention U-Net & +0.162 [+0.120, +0.209] & <0.001 & <0.001 & 65 / 9 \\
+Scenario A (brain only) & Resolution & Attention U-Net & +0.047 [+0.031, +0.063] & <0.001 & <0.001 & 61 / 13 \\
+Scenario A (brain only) & Combined & Attention U-Net & +0.246 [+0.198, +0.295] & <0.001 & <0.001 & 72 / 2 \\
+Scenario A (brain only) & Noise & ResUNet & +0.062 [+0.046, +0.078] & <0.001 & <0.001 & 60 / 14 \\
+Scenario A (brain only) & Motion & ResUNet & +0.018 [+0.007, +0.029] & <0.001 & <0.001 & 52 / 22 \\
+Scenario A (brain only) & Bias & ResUNet & +0.069 [+0.035, +0.106] & <0.001 & <0.001 & 55 / 19 \\
+Scenario A (brain only) & Gamma & ResUNet & +0.227 [+0.178, +0.280] & <0.001 & <0.001 & 70 / 4 \\
+Scenario A (brain only) & Resolution & ResUNet & +0.038 [+0.020, +0.057] & <0.001 & <0.001 & 55 / 19 \\
+Scenario A (brain only) & Combined & ResUNet & +0.320 [+0.255, +0.385] & <0.001 & <0.001 & 71 / 3 \\
+Scenario A (brain only) & Noise & DAR-UNet & +0.032 [+0.022, +0.044] & <0.001 & <0.001 & 58 / 16 \\
+Scenario A (brain only) & Motion & DAR-UNet & +0.025 [+0.014, +0.035] & <0.001 & <0.001 & 59 / 15 \\
+Scenario A (brain only) & Bias & DAR-UNet & +0.067 [+0.039, +0.099] & <0.001 & <0.001 & 53 / 21 \\
+Scenario A (brain only) & Gamma & DAR-UNet & +0.156 [+0.121, +0.194] & <0.001 & <0.001 & 68 / 6 \\
+Scenario A (brain only) & Resolution & DAR-UNet & +0.048 [+0.030, +0.066] & <0.001 & <0.001 & 62 / 12 \\
+Scenario A (brain only) & Combined & DAR-UNet & +0.286 [+0.229, +0.346] & <0.001 & <0.001 & 71 / 3 \\
+Scenario A (brain only) & Noise & SwinUNETR & +0.015 [+0.009, +0.020] & <0.001 & <0.001 & 56 / 18 \\
+Scenario A (brain only) & Motion & SwinUNETR & +0.016 [+0.006, +0.024] & <0.001 & <0.001 & 52 / 22 \\
+Scenario A (brain only) & Bias & SwinUNETR & +0.059 [+0.036, +0.082] & <0.001 & <0.001 & 56 / 18 \\
+Scenario A (brain only) & Gamma & SwinUNETR & +0.105 [+0.077, +0.135] & <0.001 & <0.001 & 66 / 8 \\
+Scenario A (brain only) & Resolution & SwinUNETR & +0.017 [+0.006, +0.027] & <0.001 & <0.001 & 52 / 22 \\
+Scenario A (brain only) & Combined & SwinUNETR & +0.264 [+0.223, +0.305] & <0.001 & <0.001 & 72 / 2 \\
+Scenario B (whole image) & Noise & U-Net & +0.026 [+0.017, +0.035] & <0.001 & <0.001 & 55 / 19 \\
+Scenario B (whole image) & Motion & U-Net & +0.030 [+0.023, +0.037] & <0.001 & <0.001 & 66 / 8 \\
+Scenario B (whole image) & Bias & U-Net & +0.152 [+0.124, +0.179] & <0.001 & <0.001 & 67 / 7 \\
+Scenario B (whole image) & Gamma & U-Net & +0.258 [+0.221, +0.292] & <0.001 & <0.001 & 71 / 3 \\
+Scenario B (whole image) & Resolution & U-Net & +0.046 [+0.029, +0.064] & <0.001 & <0.001 & 62 / 12 \\
+Scenario B (whole image) & Combined & U-Net & +0.402 [+0.358, +0.441] & <0.001 & <0.001 & 72 / 2 \\
+Scenario B (whole image) & Noise & Attention U-Net & +0.030 [+0.021, +0.040] & <0.001 & <0.001 & 59 / 15 \\
+Scenario B (whole image) & Motion & Attention U-Net & +0.030 [+0.023, +0.037] & <0.001 & <0.001 & 62 / 12 \\
+Scenario B (whole image) & Bias & Attention U-Net & +0.085 [+0.055, +0.116] & <0.001 & <0.001 & 57 / 17 \\
+Scenario B (whole image) & Gamma & Attention U-Net & +0.148 [+0.102, +0.195] & <0.001 & <0.001 & 64 / 10 \\
+Scenario B (whole image) & Resolution & Attention U-Net & +0.049 [+0.034, +0.063] & <0.001 & <0.001 & 61 / 13 \\
+Scenario B (whole image) & Combined & Attention U-Net & +0.292 [+0.251, +0.332] & <0.001 & <0.001 & 70 / 4 \\
+Scenario B (whole image) & Noise & ResUNet & +0.074 [+0.057, +0.093] & <0.001 & <0.001 & 62 / 12 \\
+Scenario B (whole image) & Motion & ResUNet & +0.022 [+0.013, +0.030] & <0.001 & <0.001 & 57 / 17 \\
+Scenario B (whole image) & Bias & ResUNet & +0.140 [+0.106, +0.173] & <0.001 & <0.001 & 66 / 8 \\
+Scenario B (whole image) & Gamma & ResUNet & +0.394 [+0.355, +0.433] & <0.001 & <0.001 & 73 / 1 \\
+Scenario B (whole image) & Resolution & ResUNet & +0.039 [+0.022, +0.056] & <0.001 & <0.001 & 55 / 19 \\
+Scenario B (whole image) & Combined & ResUNet & +0.431 [+0.381, +0.477] & <0.001 & <0.001 & 71 / 3 \\
+Scenario B (whole image) & Noise & DAR-UNet & -0.001 [-0.026, +0.019] & 0.002 & 0.002 & 52 / 22 \\
+Scenario B (whole image) & Motion & DAR-UNet & +0.027 [+0.015, +0.038] & <0.001 & <0.001 & 59 / 15 \\
+Scenario B (whole image) & Bias & DAR-UNet & +0.111 [+0.079, +0.145] & <0.001 & <0.001 & 57 / 17 \\
+Scenario B (whole image) & Gamma & DAR-UNet & +0.216 [+0.185, +0.248] & <0.001 & <0.001 & 71 / 3 \\
+Scenario B (whole image) & Resolution & DAR-UNet & +0.051 [+0.033, +0.069] & <0.001 & <0.001 & 61 / 13 \\
+Scenario B (whole image) & Combined & DAR-UNet & +0.414 [+0.364, +0.462] & <0.001 & <0.001 & 71 / 3 \\
+Scenario B (whole image) & Noise & SwinUNETR & -0.043 [-0.068, -0.021] & 0.006 & 0.006 & 31 / 43 \\
+Scenario B (whole image) & Motion & SwinUNETR & -0.022 [-0.046, -0.001] & 0.786 & 0.786 & 43 / 31 \\
+Scenario B (whole image) & Bias & SwinUNETR & +0.057 [+0.031, +0.083] & <0.001 & <0.001 & 60 / 14 \\
+Scenario B (whole image) & Gamma & SwinUNETR & +0.196 [+0.166, +0.225] & <0.001 & <0.001 & 69 / 5 \\
+Scenario B (whole image) & Resolution & SwinUNETR & +0.016 [+0.004, +0.027] & <0.001 & <0.001 & 51 / 23 \\
+Scenario B (whole image) & Combined & SwinUNETR & +0.311 [+0.268, +0.352] & <0.001 & <0.001 & 71 / 3 \\
+\bottomrule
+\end{tabular}
+\end{table}

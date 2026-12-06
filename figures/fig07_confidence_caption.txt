@@ -1,0 +1,1 @@
+Confidence and errors. (a–c) Reliability diagrams for clean images and Noise S3 in Scenarios A and B. (d) Foreground ECE at S3. (e) Confident errors at Noise S3.

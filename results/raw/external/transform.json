@@ -1,0 +1,74 @@
+{
+ "op": [
+  false,
+  0,
+  false
+ ],
+ "channels": [
+  "flair",
+  "t1",
+  "t1ce",
+  "t2"
+ ],
+ "ref_ornt": [
+  [
+   0.0,
+   -1.0
+  ],
+  [
+   1.0,
+   -1.0
+  ],
+  [
+   2.0,
+   1.0
+  ]
+ ],
+ "ref_axcodes": "LPS",
+ "norm": "slice_zscore_all",
+ "ok": true,
+ "exact": true,
+ "errors": {
+  "slice_zscore_all": 2.384185791015625e-07,
+  "slice_zscore_all_ddof1": 0.0012969970703125,
+  "volume_zscore_all": 146.09059143066406,
+  "slice_zscore_brain": 148.30685424804688,
+  "slice_zscore_brain_bg0": 148.30685424804688,
+  "volume_zscore_brain": 148.34954833984375,
+  "volume_zscore_brain_bg0": 148.34954833984375,
+  "slice_zscore_joint": 125.98038482666016,
+  "slice_minmax": 148.18016052246094,
+  "volume_minmax": 148.5258026123047,
+  "raw": 2174.545654296875
+ },
+ "functional": {
+  "slice_zscore_all": 0.0
+ },
+ "labels": {
+  "0": 1.0,
+  "1": 1.0,
+  "2": 1.0
+ },
+ "mapping": {
+  "16": {
+   "case": "BraTS20_Training_016",
+   "r": 1.0000001234436984
+  },
+  "19": {
+   "case": "BraTS20_Training_019",
+   "r": 0.9999997924752703
+  },
+  "21": {
+   "case": "BraTS20_Training_021",
+   "r": 0.9999996519230541
+  },
+  "25": {
+   "case": "BraTS20_Training_025",
+   "r": 1.0000002069872258
+  },
+  "29": {
+   "case": "BraTS20_Training_029",
+   "r": 0.999999947672006
+  }
+ }
+}

@@ -1,0 +1,1 @@
+Mean change in whole-tumor Dice from clean data to S3 in (a) Scenario A and (b) Scenario B. 74 patients, seed-averaged.

@@ -1,0 +1,29 @@
+Condition,Architecture,Phase 3 manuscript,"Original checkpoint, Scenario B (whole image)","Original checkpoint, Scenario A (brain only)","Retrained, 3 seeds, Scenario A"
+Clean,U-Net,0.8657,0.8657,0.8657,0.8728
+Clean,Attention U-Net,0.8635,0.8635,0.8635,0.878
+Clean,ResUNet,0.8441,0.8441,0.8441,0.8672
+Clean,DAR-UNet,0.8499,0.8499,0.8499,0.875
+Noise S3,U-Net,0.8487,0.8478,0.8358,0.843
+Noise S3,Attention U-Net,0.8306,0.8304,0.8308,0.8425
+Noise S3,ResUNet,0.8221,0.8214,0.8223,0.8262
+Noise S3,DAR-UNet,0.6156,0.6156,0.8275,0.847
+Motion S3,U-Net,0.7969,0.8306,0.8362,0.8484
+Motion S3,Attention U-Net,0.8057,0.8243,0.8321,0.8514
+Motion S3,ResUNet,0.7791,0.8021,0.8119,0.8466
+Motion S3,DAR-UNet,0.7788,0.7926,0.804,0.854
+Bias S3,U-Net,0.7827,0.7488,0.7882,0.8165
+Bias S3,Attention U-Net,0.7837,0.7769,0.783,0.8175
+Bias S3,ResUNet,0.7425,0.7558,0.7581,0.8106
+Bias S3,DAR-UNet,0.8035,0.7277,0.7925,0.8178
+Gamma S3,U-Net,0.7942,0.5678,0.6826,0.7355
+Gamma S3,Attention U-Net,0.8164,0.6019,0.6587,0.738
+Gamma S3,ResUNet,0.7796,0.5568,0.6691,0.6729
+Gamma S3,DAR-UNet,0.7742,0.53,0.6626,0.7509
+Resolution S3,U-Net,0.8197,0.8197,0.8254,0.8247
+Resolution S3,Attention U-Net,0.7842,0.7842,0.7925,0.828
+Resolution S3,ResUNet,0.7841,0.7841,0.7903,0.8249
+Resolution S3,DAR-UNet,0.7212,0.7211,0.7296,0.8304
+Combined S3,U-Net,0.5497,0.2828,0.5378,0.572
+Combined S3,Attention U-Net,0.5356,0.2974,0.4965,0.5757
+Combined S3,ResUNet,0.4955,0.3196,0.5067,0.5224
+Combined S3,DAR-UNet,0.4518,0.2223,0.4358,0.5542

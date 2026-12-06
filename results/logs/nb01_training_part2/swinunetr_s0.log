@@ -1,0 +1,8 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795455350.687170      75 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+resumed at epoch 16
+[swinunetr s0] epoch 16/20 loss 0.0582 | val WT 0.9202 TC 0.8373 ET 0.7921 | best 0.9209 | 18.4 min
+[swinunetr s0] epoch 17/20 loss 0.0572 | val WT 0.9192 TC 0.8372 ET 0.8218 | best 0.9209 | 18.1 min
+[swinunetr s0] epoch 18/20 loss 0.0560 | val WT 0.9197 TC 0.8375 ET 0.7957 | best 0.9209 | 17.9 min
+[swinunetr s0] epoch 19/20 loss 0.0556 | val WT 0.9199 TC 0.8374 ET 0.7931 | best 0.9209 | 17.9 min
+finished /kaggle/working/runs/swinunetr_s0 best val WT 0.9209

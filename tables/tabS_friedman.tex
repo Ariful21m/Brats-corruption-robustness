@@ -1,0 +1,50 @@
+\begin{table}[t]
+\centering
+\caption{Friedman test across the five architectures for every condition in both scenarios. n = 74 patients, seed-averaged Dice; Kendall's W = χ²/(n(k - 1)); spread: difference between the highest and lowest mean Dice.}
+\label{tab:tabS_friedman}
+\small
+\begin{tabular}{l l l l l l l l l}
+\toprule
+Scenario & condition & chi2 & p & q (BH, 18) & Kendall W & highest & lowest & Spread of means \\
+\midrule
+Scenario A (brain only) & Clean & 18.200 & 0.001 & n/a & 0.061 & Attention U-Net & ResUNet & 0.011 \\
+Scenario A (brain only) & Noise S1 & 18.500 & <0.001 & 0.002 & 0.063 & Attention U-Net & ResUNet & 0.011 \\
+Scenario A (brain only) & Noise S2 & 17.900 & 0.001 & 0.003 & 0.060 & Attention U-Net & ResUNet & 0.012 \\
+Scenario A (brain only) & Noise S3 & 31.800 & <0.001 & <0.001 & 0.108 & SwinUNETR & ResUNet & 0.029 \\
+Scenario A (brain only) & Motion S1 & 14.000 & 0.007 & 0.009 & 0.047 & Attention U-Net & ResUNet & 0.008 \\
+Scenario A (brain only) & Motion S2 & 16.900 & 0.002 & 0.004 & 0.057 & SwinUNETR & U-Net & 0.007 \\
+Scenario A (brain only) & Motion S3 & 12.700 & 0.013 & 0.015 & 0.043 & SwinUNETR & ResUNet & 0.010 \\
+Scenario A (brain only) & Bias S1 & 24.700 & <0.001 & <0.001 & 0.083 & Attention U-Net & ResUNet & 0.009 \\
+Scenario A (brain only) & Bias S2 & 14.500 & 0.006 & 0.009 & 0.049 & Attention U-Net & ResUNet & 0.009 \\
+Scenario A (brain only) & Bias S3 & 11.300 & 0.024 & 0.025 & 0.038 & DAR-UNet & ResUNet & 0.007 \\
+Scenario A (brain only) & Gamma S1 & 25.900 & <0.001 & <0.001 & 0.087 & SwinUNETR & ResUNet & 0.015 \\
+Scenario A (brain only) & Gamma S2 & 53.200 & <0.001 & <0.001 & 0.180 & SwinUNETR & ResUNet & 0.042 \\
+Scenario A (brain only) & Gamma S3 & 62.500 & <0.001 & <0.001 & 0.211 & SwinUNETR & ResUNet & 0.105 \\
+Scenario A (brain only) & Resolution S1 & 10.600 & 0.032 & 0.032 & 0.036 & SwinUNETR & ResUNet & 0.007 \\
+Scenario A (brain only) & Resolution S2 & 24.800 & <0.001 & <0.001 & 0.084 & SwinUNETR & U-Net & 0.014 \\
+Scenario A (brain only) & Resolution S3 & 44.200 & <0.001 & <0.001 & 0.149 & SwinUNETR & U-Net & 0.034 \\
+Scenario A (brain only) & Combined S1 & 14.800 & 0.005 & 0.008 & 0.050 & SwinUNETR & U-Net & 0.015 \\
+Scenario A (brain only) & Combined S2 & 13.000 & 0.011 & 0.013 & 0.044 & SwinUNETR & ResUNet & 0.035 \\
+Scenario A (brain only) & Combined S3 & 14.000 & 0.007 & 0.009 & 0.047 & Attention U-Net & ResUNet & 0.053 \\
+Scenario B (whole image) & Clean & 18.200 & 0.001 & n/a & 0.061 & Attention U-Net & ResUNet & 0.011 \\
+Scenario B (whole image) & Noise S1 & 71.600 & <0.001 & <0.001 & 0.242 & Attention U-Net & SwinUNETR & 0.016 \\
+Scenario B (whole image) & Noise S2 & 112.900 & <0.001 & <0.001 & 0.381 & Attention U-Net & SwinUNETR & 0.044 \\
+Scenario B (whole image) & Noise S3 & 153.800 & <0.001 & <0.001 & 0.519 & Attention U-Net & DAR-UNet & 0.076 \\
+Scenario B (whole image) & Motion S1 & 106.800 & <0.001 & <0.001 & 0.361 & Attention U-Net & SwinUNETR & 0.036 \\
+Scenario B (whole image) & Motion S2 & 124.300 & <0.001 & <0.001 & 0.420 & DAR-UNet & SwinUNETR & 0.047 \\
+Scenario B (whole image) & Motion S3 & 114.700 & <0.001 & <0.001 & 0.388 & DAR-UNet & SwinUNETR & 0.047 \\
+Scenario B (whole image) & Bias S1 & 163.700 & <0.001 & <0.001 & 0.553 & Attention U-Net & SwinUNETR & 0.175 \\
+Scenario B (whole image) & Bias S2 & 165.000 & <0.001 & <0.001 & 0.558 & DAR-UNet & SwinUNETR & 0.149 \\
+Scenario B (whole image) & Bias S3 & 153.200 & <0.001 & <0.001 & 0.518 & DAR-UNet & U-Net & 0.134 \\
+Scenario B (whole image) & Gamma S1 & 123.400 & <0.001 & <0.001 & 0.417 & Attention U-Net & ResUNet & 0.121 \\
+Scenario B (whole image) & Gamma S2 & 146.600 & <0.001 & <0.001 & 0.495 & DAR-UNet & U-Net & 0.224 \\
+Scenario B (whole image) & Gamma S3 & 155.100 & <0.001 & <0.001 & 0.524 & DAR-UNet & ResUNet & 0.248 \\
+Scenario B (whole image) & Resolution S1 & 15.800 & 0.003 & 0.003 & 0.053 & SwinUNETR & ResUNet & 0.008 \\
+Scenario B (whole image) & Resolution S2 & 21.700 & <0.001 & <0.001 & 0.073 & SwinUNETR & U-Net & 0.014 \\
+Scenario B (whole image) & Resolution S3 & 42.100 & <0.001 & <0.001 & 0.142 & SwinUNETR & U-Net & 0.033 \\
+Scenario B (whole image) & Combined S1 & 110.400 & <0.001 & <0.001 & 0.373 & DAR-UNet & ResUNet & 0.114 \\
+Scenario B (whole image) & Combined S2 & 116.700 & <0.001 & <0.001 & 0.394 & Attention U-Net & SwinUNETR & 0.169 \\
+Scenario B (whole image) & Combined S3 & 59.300 & <0.001 & <0.001 & 0.200 & DAR-UNet & U-Net & 0.110 \\
+\bottomrule
+\end{tabular}
+\end{table}

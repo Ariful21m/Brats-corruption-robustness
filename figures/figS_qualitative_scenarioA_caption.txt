@@ -1,0 +1,1 @@
+Predictions of the seed-0 models in Scenario A for test patient 16, on the slice with the largest tumor. Patient 16 has the median Dice at Noise S3; numbers: slice Dice.

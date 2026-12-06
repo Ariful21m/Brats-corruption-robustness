@@ -1,0 +1,13 @@
+# never commit
+*.pth
+*.pt.bak
+*.h5
+*.nii
+*.nii.gz
+kaggle.json
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

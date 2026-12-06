@@ -1,0 +1,7 @@
+Corruption,Real-world source,Implementation (S1 / S2 / S3),Scenario A,Scenario B,In-brain PSNR at S3 (dB)
+Noise,"Thermal receiver noise (low field, short or accelerated scans)","Gaussian noise, σ = 0.05 / 0.15 / 0.30 × data SD (0.939)",inside the brain only,"whole image, background included",27.2
+Motion,"Patient movement during k-space filling (blurring, ghosting)",In-plane rotation of 2 / 5 / 10° at 55% of a Cartesian acquisition (k-space simulation),inside the brain only,"whole image, background included",25.7
+Bias,Coil sensitivity / B1 inhomogeneity (smooth shading),"TorchIO bias field, coefficients 0.10 / 0.25 / 0.40, order 3",inside the brain only,"whole image, background included",19.0
+Gamma,Protocol or scanner contrast change,"Gamma transform, |log γ| = 0.2 / 0.4 / 0.6, random direction; per-channel 0.5–99.5th percentile clip",inside the brain only,"whole image, background included",16.4
+Resolution,Thick slices or small acquisition matrix,"In-plane bilinear down- and up-sampling, factor 1.5 / 2.5 / 4.0",inside the brain only,"whole image, background included",22.8
+Combined,Several artifacts at once,Noise → Motion → Bias → Gamma → Resolution at the same severity,inside the brain only,"whole image, background included",12.8

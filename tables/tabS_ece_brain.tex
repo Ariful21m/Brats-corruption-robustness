@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{In-brain ECE on clean data and at S3, computed on the same voxels in every condition. Mean over 74 patients of the seed-averaged value; Scenario B was recorded for Noise, Bias and Gamma S3.}
+\label{tab:tabS_ece_brain}
+\small
+\begin{tabular}{l l l l l l l l l l l}
+\toprule
+Architecture & Clean & A: Noise S3 & A: Motion S3 & A: Bias S3 & A: Gamma S3 & A: Resolution S3 & A: Combined S3 & B: Noise S3 & B: Bias S3 & B: Gamma S3 \\
+\midrule
+U-Net & 0.0103 & 0.0126 & 0.0135 & 0.0158 & 0.0254 & 0.0163 & 0.0410 & 0.0125 & 0.0154 & 0.0256 \\
+Attention U-Net & 0.0099 & 0.0125 & 0.0135 & 0.0152 & 0.0256 & 0.0161 & 0.0412 & 0.0120 & 0.0150 & 0.0264 \\
+ResUNet & 0.0097 & 0.0132 & 0.0128 & 0.0147 & 0.0294 & 0.0156 & 0.0421 & 0.0140 & 0.0144 & 0.0301 \\
+DAR-UNet & 0.0099 & 0.0118 & 0.0131 & 0.0147 & 0.0227 & 0.0159 & 0.0435 & 0.0164 & 0.0148 & 0.0383 \\
+SwinUNETR & 0.0102 & 0.0113 & 0.0126 & 0.0168 & 0.0208 & 0.0127 & 0.0618 & 0.0112 & 0.0200 & 0.0502 \\
+\bottomrule
+\end{tabular}
+\end{table}

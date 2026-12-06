@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{The three-seed ensemble against its members when one or two runs dropped by at least 0.10 at S3.}
+\label{tab:tabS_ensemble_vs_members}
+\small
+\begin{tabular}{l l l l l l l}
+\toprule
+Scenario & Architecture & Corruption (S3) & Member drops (s0 / s1 / s2) & Ensemble drop & Members ≥ 0.10 & Ensemble ≥ 0.10 \\
+\midrule
+Scenario A (brain only) & SwinUNETR & Gamma & 0.080 / 0.088 / 0.114 & 0.082 & 1/3 & no \\
+Scenario A (brain only) & DAR-UNet -ASPP & Gamma & 0.099 / 0.118 / 0.142 & 0.114 & 2/3 & yes \\
+Scenario B (whole image) & ResUNet & Bias & 0.220 / 0.202 / 0.089 & 0.128 & 2/3 & yes \\
+Scenario B (whole image) & DAR-UNet & Noise & 0.031 / 0.255 / 0.019 & 0.022 & 1/3 & no \\
+Scenario B (whole image) & DAR-UNet & Bias & 0.081 / 0.108 / 0.124 & 0.108 & 2/3 & yes \\
+Scenario B (whole image) & SwinUNETR & Noise & 0.096 / 0.036 / 0.152 & 0.009 & 1/3 & no \\
+Scenario B (whole image) & SwinUNETR & Motion & 0.121 / 0.031 / 0.050 & 0.016 & 1/3 & no \\
+Scenario B (whole image) & DAR-UNet -CBAM & Noise & 0.445 / 0.075 / 0.154 & 0.160 & 2/3 & yes \\
+Scenario B (whole image) & DAR-UNet -CBAM & Bias & 0.115 / 0.151 / 0.097 & 0.120 & 2/3 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

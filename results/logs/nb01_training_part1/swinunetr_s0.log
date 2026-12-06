@@ -1,0 +1,17 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795391655.000168     883 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+[swinunetr s0] epoch 1/20 loss 0.6826 | val WT 0.9040 TC 0.8022 ET 0.7795 | best 0.9040 | 19.0 min
+[swinunetr s0] epoch 2/20 loss 0.1790 | val WT 0.9153 TC 0.8165 ET 0.8211 | best 0.9153 | 19.3 min
+[swinunetr s0] epoch 3/20 loss 0.1299 | val WT 0.9145 TC 0.8173 ET 0.7776 | best 0.9153 | 19.3 min
+[swinunetr s0] epoch 4/20 loss 0.1124 | val WT 0.9148 TC 0.8498 ET 0.7818 | best 0.9153 | 19.3 min
+[swinunetr s0] epoch 5/20 loss 0.1010 | val WT 0.9193 TC 0.8442 ET 0.7867 | best 0.9193 | 19.3 min
+[swinunetr s0] epoch 6/20 loss 0.0939 | val WT 0.9164 TC 0.8300 ET 0.8161 | best 0.9193 | 19.3 min
+[swinunetr s0] epoch 7/20 loss 0.0869 | val WT 0.9171 TC 0.8407 ET 0.7929 | best 0.9193 | 19.3 min
+[swinunetr s0] epoch 8/20 loss 0.0829 | val WT 0.9191 TC 0.8317 ET 0.7926 | best 0.9193 | 19.3 min
+[swinunetr s0] epoch 9/20 loss 0.0782 | val WT 0.9203 TC 0.8272 ET 0.8124 | best 0.9203 | 19.3 min
+[swinunetr s0] epoch 10/20 loss 0.0744 | val WT 0.9190 TC 0.8335 ET 0.7985 | best 0.9203 | 19.3 min
+[swinunetr s0] epoch 11/20 loss 0.0701 | val WT 0.9194 TC 0.8378 ET 0.8148 | best 0.9203 | 19.3 min
+[swinunetr s0] epoch 12/20 loss 0.0672 | val WT 0.9207 TC 0.8384 ET 0.7801 | best 0.9207 | 19.3 min
+[swinunetr s0] epoch 13/20 loss 0.0649 | val WT 0.9208 TC 0.8367 ET 0.8199 | best 0.9208 | 19.3 min
+[swinunetr s0] epoch 14/20 loss 0.0616 | val WT 0.9209 TC 0.8368 ET 0.8154 | best 0.9209 | 19.3 min
+[swinunetr s0] epoch 15/20 loss 0.0599 | val WT 0.9205 TC 0.8388 ET 0.7942 | best 0.9209 | 19.3 min

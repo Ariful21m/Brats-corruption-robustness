@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Clean test-set performance of every network, including tumor core and enhancing tumor Dice. Per patient averaged over three seeds; mean $\pm$ SD over 74 patients (Dice with bootstrap 95\% CI); ensemble: mean probability of the three seeds.}
+\label{tab:tabS_clean_performance}
+\small
+\begin{tabular}{l l l l l l l l l l l l l}
+\toprule
+Architecture & Dice & Dice seed SD & Ensemble Dice & IoU & Sensitivity & Precision & Specificity & HD95 (mm) & ASSD (mm) & Volume error, median (IQR) & TC Dice & ET Dice \\
+\midrule
+U-Net & 0.8728 [0.8403, 0.8987] & 0.0026 & 0.8770 & 0.792 $\pm$ 0.154 & 0.854 $\pm$ 0.166 & 0.919 $\pm$ 0.065 & 0.9993 & 12.53 $\pm$ 14.47 & 2.12 $\pm$ 1.96 & 0.080 (0.032–0.163) & 0.812 $\pm$ 0.217 & 0.708 $\pm$ 0.304 \\
+Attention U-Net & 0.8780 [0.8488, 0.9024] & 0.0036 & 0.8830 & 0.798 $\pm$ 0.148 & 0.861 $\pm$ 0.161 & 0.921 $\pm$ 0.057 & 0.9992 & 13.00 $\pm$ 14.31 & 2.08 $\pm$ 1.81 & 0.084 (0.036–0.153) & 0.824 $\pm$ 0.220 & 0.715 $\pm$ 0.304 \\
+ResUNet & 0.8672 [0.8280, 0.8980] & 0.0008 & 0.8705 & 0.788 $\pm$ 0.172 & 0.842 $\pm$ 0.185 & 0.920 $\pm$ 0.107 & 0.9993 & 11.65 $\pm$ 15.24 & 2.46 $\pm$ 4.85 & 0.094 (0.032–0.155) & 0.818 $\pm$ 0.216 & 0.720 $\pm$ 0.299 \\
+DAR-UNet & 0.8750 [0.8429, 0.9019] & 0.0022 & 0.8783 & 0.796 $\pm$ 0.160 & 0.858 $\pm$ 0.174 & 0.924 $\pm$ 0.057 & 0.9992 & 12.19 $\pm$ 17.23 & 2.06 $\pm$ 2.18 & 0.073 (0.031–0.160) & 0.823 $\pm$ 0.226 & 0.719 $\pm$ 0.293 \\
+SwinUNETR & 0.8725 [0.8435, 0.8973] & 0.0021 & 0.8780 & 0.790 $\pm$ 0.152 & 0.841 $\pm$ 0.164 & 0.933 $\pm$ 0.052 & 0.9993 & 10.60 $\pm$ 13.48 & 1.97 $\pm$ 1.78 & 0.079 (0.033–0.185) & 0.786 $\pm$ 0.253 & 0.702 $\pm$ 0.301 \\
+DAR-UNet -ASPP & 0.8737 [0.8377, 0.9023] & 0.0009 & 0.8764 & 0.796 $\pm$ 0.165 & 0.855 $\pm$ 0.178 & 0.925 $\pm$ 0.056 & 0.9993 & 10.02 $\pm$ 11.48 & 1.96 $\pm$ 1.88 & 0.071 (0.034–0.166) & 0.828 $\pm$ 0.212 & 0.724 $\pm$ 0.285 \\
+DAR-UNet -CBAM & 0.8737 [0.8384, 0.9023] & 0.0023 & 0.8759 & 0.796 $\pm$ 0.163 & 0.858 $\pm$ 0.177 & 0.925 $\pm$ 0.057 & 0.9992 & 9.30 $\pm$ 11.07 & 1.96 $\pm$ 2.00 & 0.074 (0.032–0.155) & 0.811 $\pm$ 0.241 & 0.725 $\pm$ 0.296 \\
+\bottomrule
+\end{tabular}
+\end{table}

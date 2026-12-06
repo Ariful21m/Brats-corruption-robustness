@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Ensemble variance in Scenario A on clean data and at S3. Mean over foreground voxels of the variance of the three seeds' probabilities (in brackets: patients whose variance rose).}
+\label{tab:tabS_ensemble_variance}
+\small
+\begin{tabular}{l l l l l l}
+\toprule
+Architecture & Ensemble variance, clean & Noise S3 (patients up) & Bias S3 (patients up) & Gamma S3 (patients up) & Combined S3 (patients up) \\
+\midrule
+U-Net & 0.0185 & 0.0260 (66/74) & 0.0256 (60/74) & 0.0403 (70/74) & 0.0518 (69/74) \\
+Attention U-Net & 0.0177 & 0.0200 (56/74) & 0.0224 (55/74) & 0.0348 (64/74) & 0.0546 (71/74) \\
+ResUNet & 0.0127 & 0.0163 (56/74) & 0.0171 (57/74) & 0.0304 (71/74) & 0.0435 (65/74) \\
+DAR-UNet & 0.0126 & 0.0175 (67/74) & 0.0167 (57/74) & 0.0250 (65/74) & 0.0380 (71/74) \\
+SwinUNETR & 0.0186 & 0.0196 (54/74) & 0.0317 (65/74) & 0.0437 (72/74) & 0.0670 (72/74) \\
+\bottomrule
+\end{tabular}
+\end{table}

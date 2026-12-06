@@ -1,0 +1,1 @@
+Validation whole-tumor Dice per epoch for every run; dots mark the selected checkpoint.

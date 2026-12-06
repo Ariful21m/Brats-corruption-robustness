@@ -1,0 +1,1 @@
+Component ablation of DAR-UNet: change in whole-tumor Dice when a block is bypassed in the trained network (frozen) or the network is retrained without it (mean and 95% CI).

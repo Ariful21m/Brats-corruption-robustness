@@ -1,0 +1,1 @@
+DAR-UNet, designed in Phase 1: a residual encoder–decoder with CBAM on the skip connections, an ASPP bottleneck and deep supervision. The two retrained ablations replace ASPP by a residual block (−ASPP) or remove CBAM (−CBAM).

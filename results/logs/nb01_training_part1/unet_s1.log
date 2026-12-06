@@ -1,0 +1,17 @@
+[unet s1] epoch 1/20 loss 1.1556 | val WT 0.8746 TC 0.7326 ET 0.6594 | best 0.8746 | 5.0 min
+[unet s1] epoch 2/20 loss 0.5497 | val WT 0.9132 TC 0.8246 ET 0.7925 | best 0.9132 | 5.1 min
+[unet s1] epoch 3/20 loss 0.1937 | val WT 0.9104 TC 0.8331 ET 0.8080 | best 0.9132 | 5.1 min
+[unet s1] epoch 4/20 loss 0.1366 | val WT 0.9142 TC 0.8343 ET 0.7995 | best 0.9142 | 5.1 min
+[unet s1] epoch 5/20 loss 0.1201 | val WT 0.9192 TC 0.8380 ET 0.8113 | best 0.9192 | 5.1 min
+[unet s1] epoch 6/20 loss 0.1095 | val WT 0.9184 TC 0.8246 ET 0.7864 | best 0.9192 | 5.1 min
+[unet s1] epoch 7/20 loss 0.1030 | val WT 0.9185 TC 0.8342 ET 0.7980 | best 0.9192 | 5.2 min
+[unet s1] epoch 8/20 loss 0.0977 | val WT 0.9175 TC 0.8307 ET 0.7645 | best 0.9192 | 5.2 min
+[unet s1] epoch 9/20 loss 0.0929 | val WT 0.9202 TC 0.8419 ET 0.7818 | best 0.9202 | 5.1 min
+[unet s1] epoch 10/20 loss 0.0891 | val WT 0.9199 TC 0.8384 ET 0.8083 | best 0.9202 | 5.1 min
+[unet s1] epoch 11/20 loss 0.0843 | val WT 0.9212 TC 0.8361 ET 0.8136 | best 0.9212 | 5.2 min
+[unet s1] epoch 12/20 loss 0.0822 | val WT 0.9208 TC 0.8386 ET 0.8085 | best 0.9212 | 5.2 min
+[unet s1] epoch 13/20 loss 0.0793 | val WT 0.9214 TC 0.8361 ET 0.8093 | best 0.9214 | 5.2 min
+[unet s1] epoch 14/20 loss 0.0754 | val WT 0.9198 TC 0.8378 ET 0.7995 | best 0.9214 | 5.1 min
+[unet s1] epoch 15/20 loss 0.0739 | val WT 0.9219 TC 0.8369 ET 0.7795 | best 0.9219 | 5.1 min
+[unet s1] epoch 16/20 loss 0.0724 | val WT 0.9217 TC 0.8404 ET 0.8086 | best 0.9219 | 5.1 min
+[unet s1] epoch 17/20 loss 0.0701 | val WT 0.9217 TC 0.8396 ET 0.8067 | best 0.9219 | 5.1 min

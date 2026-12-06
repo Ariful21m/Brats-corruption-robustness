@@ -1,0 +1,1 @@
+Study design: (a) the four phases of the project; (b) how an acquisition artifact reaches the network, and the two deployment scenarios tested.

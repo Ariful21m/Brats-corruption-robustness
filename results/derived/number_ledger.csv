@@ -1,0 +1,584 @@
+key,value,source,note,tag
+phase3_dar_clean,0.8499,fig01_study_design / rows_v1 (Run A),,descriptive
+phase3_dar_noiseS3,0.6156,fig01_study_design / rows_v1 (Run A),,descriptive
+n_runs_retrained,21,Run A runs/,,descriptive
+ext_n_total_primary,981,cohorts.csv (primary rule),,pre-specified
+train_total_gpu_hours,60.6,tabS_training.csv,sum over 21 runs,descriptive
+psnr_Noise_S3,27.2,tabS_corruption_quality.csv,,descriptive
+psnr_Motion_S3,25.7,tabS_corruption_quality.csv,,descriptive
+psnr_Bias_S3,19.0,tabS_corruption_quality.csv,,descriptive
+psnr_Gamma_S3,16.4,tabS_corruption_quality.csv,,descriptive
+psnr_Resolution_S3,22.8,tabS_corruption_quality.csv,,descriptive
+psnr_Combined_S3,12.8,tabS_corruption_quality.csv,,descriptive
+fig2_maxdiff_AB_Noise,1.364,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Noise,155/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Noise,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+fig2_maxdiff_AB_Motion,3.058,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Motion,155/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Motion,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+fig2_maxdiff_AB_Bias,0.103,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Bias,155/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Bias,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+fig2_maxdiff_AB_Gamma,0.321,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Gamma,155/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Gamma,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+fig2_maxdiff_AB_Resolution,3.697,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Resolution,137/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Resolution,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+fig2_maxdiff_AB_Combined,4.256,fig02_corruption_examples,"z-score units, max over channels, shown slice",descriptive
+fig2_bg_changed_slices_B_Combined,155/155,fig02_corruption_examples,patient 61: slices whose background differs between B and A by > 0.01,descriptive
+fig2_inbrain_diff_AB_Combined,0.0,fig02_corruption_examples,"whole volume, must be 0",descriptive
+clean_dice_unet,0.8728,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_unet,0.0026,tabS_clean_performance.csv,,descriptive
+clean_dice_attunet,0.878,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_attunet,0.0036,tabS_clean_performance.csv,,descriptive
+clean_dice_resunet,0.8672,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_resunet,0.0008,tabS_clean_performance.csv,,descriptive
+clean_dice_darunet,0.875,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_darunet,0.0022,tabS_clean_performance.csv,,descriptive
+clean_dice_swinunetr,0.8725,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_swinunetr,0.0021,tabS_clean_performance.csv,,descriptive
+clean_dice_darunet_noaspp,0.8737,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_darunet_noaspp,0.0009,tabS_clean_performance.csv,,descriptive
+clean_dice_darunet_nocbam,0.8737,tabS_clean_performance.csv,"seed-averaged, 74 patients",descriptive
+clean_dice_seedSD_darunet_nocbam,0.0023,tabS_clean_performance.csv,,descriptive
+clean_friedman_p,0.0011528115370155224,section S3 output,,descriptive
+clean_friedman_W,0.061,section S3 output,,descriptive
+clean_dice_range_5arch,0.867–0.878,tabS_clean_performance.csv,,descriptive
+dDice_S3_v21_Noise_unet,-0.0298,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Noise_attunet,-0.0355,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Noise_resunet,-0.041,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Noise_darunet,-0.0279,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Noise_swinunetr,-0.0168,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Motion_unet,-0.0244,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Motion_attunet,-0.0266,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Motion_resunet,-0.0207,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Motion_darunet,-0.0209,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Motion_swinunetr,-0.0163,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Bias_unet,-0.0563,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Bias_attunet,-0.0605,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Bias_resunet,-0.0567,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Bias_darunet,-0.0572,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Bias_swinunetr,-0.0583,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Gamma_unet,-0.1373,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Gamma_attunet,-0.14,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Gamma_resunet,-0.1944,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Gamma_darunet,-0.124,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Gamma_swinunetr,-0.0943,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Resolution_unet,-0.0481,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Resolution_attunet,-0.0501,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Resolution_resunet,-0.0423,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Resolution_darunet,-0.0446,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Resolution_swinunetr,-0.0139,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Combined_unet,-0.3008,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Combined_attunet,-0.3023,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Combined_resunet,-0.3448,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Combined_darunet,-0.3208,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v21_Combined_swinunetr,-0.3179,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Noise_unet,-0.0269,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Noise_attunet,-0.0283,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Noise_resunet,-0.0494,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Noise_darunet,-0.1015,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Noise_swinunetr,-0.0944,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Motion_unet,-0.0246,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Motion_attunet,-0.026,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Motion_resunet,-0.0209,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Motion_darunet,-0.0224,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Motion_swinunetr,-0.0674,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Bias_unet,-0.2369,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Bias_attunet,-0.122,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Bias_resunet,-0.1702,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Bias_darunet,-0.1046,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Bias_swinunetr,-0.2282,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Gamma_unet,-0.4326,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Gamma_attunet,-0.2615,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Gamma_resunet,-0.4417,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Gamma_darunet,-0.2017,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Gamma_swinunetr,-0.3266,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Resolution_unet,-0.0483,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Resolution_attunet,-0.0511,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Resolution_resunet,-0.0424,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Resolution_darunet,-0.0473,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Resolution_swinunetr,-0.0153,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Combined_unet,-0.6348,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Combined_attunet,-0.5965,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Combined_resunet,-0.6155,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Combined_darunet,-0.5272,tabS_delta_dice_S3_CI.csv,,descriptive
+dDice_S3_v20_Combined_swinunetr,-0.617,tabS_delta_dice_S3_CI.csv,,descriptive
+runs_large_drop_A_Noise,0,tab03_drop_A_vs_B.csv,of 21 runs,pre-specified
+run_drop_range_A_Noise,0.011–0.047,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Noise,4,tab03_drop_A_vs_B.csv,of 21 runs,pre-specified
+run_drop_range_B_Noise,0.016–0.445,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_A_Motion,0,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_A_Motion,0.014–0.029,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Motion,1,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_B_Motion,0.017–0.121,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_A_Bias,0,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_A_Bias,0.040–0.076,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Bias,15,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_B_Bias,0.070–0.375,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_A_Gamma,18,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_A_Gamma,0.080–0.224,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Gamma,21,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_B_Gamma,0.109–0.600,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_A_Resolution,0,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_A_Resolution,0.012–0.057,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Resolution,0,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_B_Resolution,0.013–0.060,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_A_Combined,21,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_A_Combined,0.267–0.369,tab03_drop_A_vs_B.csv,,descriptive
+runs_large_drop_B_Combined,21,tab03_drop_A_vs_B.csv,of 21 runs,descriptive
+run_drop_range_B_Combined,0.410–0.674,tab03_drop_A_vs_B.csv,,descriptive
+runs_any_large_drop_A,18,tab03_drop_A_vs_B.csv,"of 21, Combined excluded",descriptive
+runs_any_large_drop_B,21,tab03_drop_A_vs_B.csv,"of 21, Combined excluded",descriptive
+clean_seed_sd_max,0.0036,tabS_seed_spread.csv,max over 7 configurations,descriptive
+noiseB_drop_range_darunet,0.019–0.255,tabS_seed_spread.csv,,descriptive
+noiseB_drop_range_darunet_nocbam,0.075–0.445,tabS_seed_spread.csv,,descriptive
+noiseB_drop_range_swinunetr,0.036–0.152,tabS_seed_spread.csv,,descriptive
+rho_val_drop_A_Noise,0.11,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Noise,0.642,tabS_predictability.csv,,exploratory
+eta2_arch_A_Noise,0.67,tabS_predictability.csv,,exploratory
+omega2_arch_A_Noise,0.52,tabS_predictability.csv,,exploratory
+pperm_arch_A_Noise,0.019,tabS_predictability.csv,,exploratory
+rho_val_drop_A_Motion,-0.28,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Motion,0.22,tabS_predictability.csv,,exploratory
+eta2_arch_A_Motion,0.58,tabS_predictability.csv,,exploratory
+omega2_arch_A_Motion,0.4,tabS_predictability.csv,,exploratory
+pperm_arch_A_Motion,0.057,tabS_predictability.csv,,exploratory
+rho_val_drop_A_Bias,-0.24,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Bias,0.291,tabS_predictability.csv,,exploratory
+eta2_arch_A_Bias,0.04,tabS_predictability.csv,,exploratory
+omega2_arch_A_Bias,-0.32,tabS_predictability.csv,,exploratory
+pperm_arch_A_Bias,0.982,tabS_predictability.csv,,exploratory
+rho_val_drop_A_Gamma,0.16,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Gamma,0.486,tabS_predictability.csv,,exploratory
+eta2_arch_A_Gamma,0.82,tabS_predictability.csv,,exploratory
+omega2_arch_A_Gamma,0.73,tabS_predictability.csv,,exploratory
+pperm_arch_A_Gamma,0.0,tabS_predictability.csv,,exploratory
+rho_val_drop_A_Resolution,-0.01,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Resolution,0.973,tabS_predictability.csv,,exploratory
+eta2_arch_A_Resolution,0.8,tabS_predictability.csv,,exploratory
+omega2_arch_A_Resolution,0.7,tabS_predictability.csv,,exploratory
+pperm_arch_A_Resolution,0.009,tabS_predictability.csv,,exploratory
+rho_val_drop_A_Combined,-0.05,tabS_predictability.csv,,exploratory
+p_rho_val_drop_A_Combined,0.836,tabS_predictability.csv,,exploratory
+eta2_arch_A_Combined,0.37,tabS_predictability.csv,,exploratory
+omega2_arch_A_Combined,0.12,tabS_predictability.csv,,exploratory
+pperm_arch_A_Combined,0.289,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Noise,-0.23,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Noise,0.311,tabS_predictability.csv,,exploratory
+eta2_arch_B_Noise,0.27,tabS_predictability.csv,,exploratory
+omega2_arch_B_Noise,-0.03,tabS_predictability.csv,,exploratory
+pperm_arch_B_Noise,0.419,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Motion,-0.49,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Motion,0.025,tabS_predictability.csv,,exploratory
+eta2_arch_B_Motion,0.5,tabS_predictability.csv,,exploratory
+omega2_arch_B_Motion,0.29,tabS_predictability.csv,,exploratory
+pperm_arch_B_Motion,0.003,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Bias,-0.46,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Bias,0.036,tabS_predictability.csv,,exploratory
+eta2_arch_B_Bias,0.48,tabS_predictability.csv,,exploratory
+omega2_arch_B_Bias,0.26,tabS_predictability.csv,,exploratory
+pperm_arch_B_Bias,0.11,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Gamma,-0.33,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Gamma,0.146,tabS_predictability.csv,,exploratory
+eta2_arch_B_Gamma,0.41,tabS_predictability.csv,,exploratory
+omega2_arch_B_Gamma,0.17,tabS_predictability.csv,,exploratory
+pperm_arch_B_Gamma,0.215,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Resolution,0.06,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Resolution,0.788,tabS_predictability.csv,,exploratory
+eta2_arch_B_Resolution,0.79,tabS_predictability.csv,,exploratory
+omega2_arch_B_Resolution,0.7,tabS_predictability.csv,,exploratory
+pperm_arch_B_Resolution,0.008,tabS_predictability.csv,,exploratory
+rho_val_drop_B_Combined,-0.37,tabS_predictability.csv,,exploratory
+p_rho_val_drop_B_Combined,0.095,tabS_predictability.csv,,exploratory
+eta2_arch_B_Combined,0.47,tabS_predictability.csv,,exploratory
+omega2_arch_B_Combined,0.25,tabS_predictability.csv,,exploratory
+pperm_arch_B_Combined,0.113,tabS_predictability.csv,,exploratory
+wide_coll_A_noise,0/9 vs 0/12,tabS_wide_context.csv,,exploratory
+wide_fisher_p_A_noise,1.0,tabS_wide_context.csv,,exploratory
+wide_mw_p_A_noise,0.4138,tabS_wide_context.csv,,exploratory
+aspp_coll_A_noise,0/6 vs 0/3,tabS_wide_context.csv,,exploratory
+aspp_fisher_p_A_noise,1.0,tabS_wide_context.csv,,exploratory
+wide_coll_B_noise,4/9 vs 0/12,tabS_wide_context.csv,,exploratory
+wide_fisher_p_B_noise,0.0211,tabS_wide_context.csv,,exploratory
+wide_mw_p_B_noise,0.0209,tabS_wide_context.csv,,exploratory
+aspp_coll_B_noise,3/6 vs 0/3,tabS_wide_context.csv,,exploratory
+aspp_fisher_p_B_noise,0.464,tabS_wide_context.csv,,exploratory
+ens_prevented_when_1_members_fail,4/4,tabS_ensemble_vs_members.csv,,exploratory
+ens_prevented_when_2_members_fail,0/5,tabS_ensemble_vs_members.csv,,exploratory
+ens_drop_noiseB_darunet,0.022,ensemble_vs_members.csv,,exploratory
+ens_drop_noiseB_swinunetr,0.009,ensemble_vs_members.csv,,exploratory
+ens_drop_noiseB_darunet_nocbam,0.16,ensemble_vs_members.csv,,exploratory
+primary_n_sig_v21,8,tabS_primary_scenarioA.csv,"of 24 tests, q < 0.05",pre-specified
+primary_n_architectural_v21,3,tabS_primary_scenarioA.csv,q < 0.05 and consistent in 3 seeds,pre-specified
+primary_n_sig_dar_better_v21,4,tabS_primary_scenarioA.csv,,pre-specified
+primary_n_sig_dar_worse_v21,4,tabS_primary_scenarioA.csv,,pre-specified
+primary_n_sig_v20,18,tabS_primary_scenarioB.csv,"of 24 tests, q < 0.05",pre-specified
+primary_n_architectural_v20,8,tabS_primary_scenarioB.csv,q < 0.05 and consistent in 3 seeds,pre-specified
+primary_n_sig_dar_better_v20,13,tabS_primary_scenarioB.csv,,pre-specified
+primary_n_sig_dar_worse_v20,5,tabS_primary_scenarioB.csv,,pre-specified
+friedman_v21_n_sig,18,tabS_friedman.csv,of 18 corrupted conditions,descriptive
+friedman_v21_W_max,0.211,tabS_friedman.csv,,descriptive
+friedman_v21_spread_max,0.105,tabS_friedman.csv,,descriptive
+friedman_v20_n_sig,18,tabS_friedman.csv,of 18 corrupted conditions,descriptive
+friedman_v20_W_max,0.558,tabS_friedman.csv,,descriptive
+friedman_v20_spread_max,0.248,tabS_friedman.csv,,descriptive
+mixed_vs_wilcoxon_sign_agree_v21,24,tabS_mixed_model.csv,of 24,descriptive
+mixed_vs_wilcoxon_sig_agree_v21,18,tabS_mixed_model.csv,of 24,descriptive
+mixed_agree_sign_v21,24,tab05_architecture_comparisons.csv,of 24,descriptive
+mixed_agree_sig_v21,18,tab05_architecture_comparisons.csv,of 24,descriptive
+mixed_agree_sign_v20,24,tab05_architecture_comparisons.csv,of 24,descriptive
+mixed_agree_sig_v20,7,tab05_architecture_comparisons.csv,of 24,descriptive
+bg_fp_out_v20_Noise_unet,1,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Noise_unet,0.0,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Noise_unet,564,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Noise_unet,154,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Noise_attunet,1,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Noise_attunet,0.0,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Noise_attunet,297,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Noise_attunet,164,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Noise_resunet,0,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Noise_resunet,0.0,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Noise_resunet,149,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Noise_resunet,156,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Noise_darunet,15859,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Noise_darunet,45.4,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Noise_darunet,5353,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Noise_darunet,217,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Noise_swinunetr,13122,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Noise_swinunetr,64.9,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Noise_swinunetr,593,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Noise_swinunetr,197,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Bias_unet,76701,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Bias_unet,90.1,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Bias_unet,720,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Bias_unet,913,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Bias_attunet,13705,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Bias_attunet,64.0,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Bias_attunet,637,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Bias_attunet,678,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Bias_resunet,37465,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Bias_resunet,84.7,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Bias_resunet,342,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Bias_resunet,378,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Bias_darunet,9255,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Bias_darunet,58.2,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Bias_darunet,756,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Bias_darunet,690,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Bias_swinunetr,45408,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Bias_swinunetr,73.8,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Bias_swinunetr,5935,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Bias_swinunetr,1821,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Gamma_unet,354230,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Gamma_unet,97.5,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Gamma_unet,2481,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Gamma_unet,673,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Gamma_attunet,23839,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Gamma_attunet,70.8,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Gamma_attunet,3336,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Gamma_attunet,559,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Gamma_resunet,361877,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Gamma_resunet,98.6,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Gamma_resunet,904,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Gamma_resunet,346,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Gamma_darunet,135,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Gamma_darunet,0.5,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Gamma_darunet,20327,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Gamma_darunet,533,tabS_fp_location.csv,,descriptive
+bg_fp_out_v20_Gamma_swinunetr,81070,tabS_fp_location.csv,,descriptive
+bg_share_out_v20_Gamma_swinunetr,60.2,tabS_fp_location.csv,% of FP outside brain,descriptive
+bg_fp_tf_in_v20_Gamma_swinunetr,35922,tabS_fp_location.csv,,descriptive
+bg_fp_tf_in_v21_Gamma_swinunetr,985,tabS_fp_location.csv,,descriptive
+bi_runs_B_lower_Noise,13,tabS_background_intervention.csv,of 25 runs,exploratory
+bi_runs_B_lower_Motion,15,tabS_background_intervention.csv,of 25 runs,exploratory
+bi_runs_B_lower_Bias,23,tabS_background_intervention.csv,of 25 runs,exploratory
+bi_runs_B_lower_Gamma,23,tabS_background_intervention.csv,of 25 runs,exploratory
+bi_runs_B_lower_Resolution,16,tabS_background_intervention.csv,of 25 runs,exploratory
+bi_runs_B_lower_Combined,25,tabS_background_intervention.csv,of 25 runs,exploratory
+safeguard_Noise_unet,0.846→0.846 (A 0.843),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Noise_unet,0.003,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Noise_attunet,0.850→0.850 (A 0.843),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Noise_attunet,0.007,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Noise_resunet,0.818→0.818 (A 0.826),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Noise_resunet,-0.008,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Noise_darunet,0.773→0.829 (A 0.847),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Noise_darunet,-0.018,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Noise_swinunetr,0.778→0.860 (A 0.856),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Noise_swinunetr,0.004,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Bias_unet,0.636→0.820 (A 0.817),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Bias_unet,0.004,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Bias_attunet,0.756→0.820 (A 0.818),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Bias_attunet,0.003,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Bias_resunet,0.697→0.813 (A 0.811),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Bias_resunet,0.002,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Bias_darunet,0.770→0.818 (A 0.818),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Bias_darunet,-0.0,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Bias_swinunetr,0.644→0.795 (A 0.814),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Bias_swinunetr,-0.019,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Gamma_unet,0.440→0.726 (A 0.735),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Gamma_unet,-0.01,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Gamma_attunet,0.617→0.722 (A 0.738),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Gamma_attunet,-0.016,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Gamma_resunet,0.426→0.654 (A 0.673),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Gamma_resunet,-0.019,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Gamma_darunet,0.673→0.674 (A 0.751),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Gamma_darunet,-0.077,tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_Gamma_swinunetr,0.546→0.678 (A 0.778),tabS_brain_mask_safeguard.csv,,exploratory
+safeguard_residual_Gamma_swinunetr,-0.101,tabS_brain_mask_safeguard.csv,,exploratory
+qual_patient,16,figS_qualitative_scenarioA,,descriptive
+fig6_fp_noiseB_darunet_s1,66478 FP voxels; 78% outside the brain; 78% on slices without brain,fig06_qualitative_scenarios,patient 97,descriptive
+fig6_fp_noiseB_darunet_s0,13081 FP voxels; 0% outside the brain; 0% on slices without brain,fig06_qualitative_scenarios,patient 97,descriptive
+fig6_fp_noiseB_unet_s2,4000 FP voxels; 0% outside the brain; 0% on slices without brain,fig06_qualitative_scenarios,patient 97,descriptive
+fig6_fp_noiseB_swinunetr_s2,39342 FP voxels; 78% outside the brain; 55% on slices without brain,fig06_qualitative_scenarios,patient 97,descriptive
+fig6_patient,97,fig06_qualitative_scenarios,,descriptive
+fig6_slice,53,fig06_qualitative_scenarios,,descriptive
+ece_clean_unet,0.171,tabS_ece.csv,,descriptive
+ece_noiseS3_unet,0.213,tabS_ece.csv,,descriptive
+ece_noiseS3_B_unet,0.197,tabS_ece.csv,,descriptive
+ece_clean_attunet,0.163,tabS_ece.csv,,descriptive
+ece_noiseS3_attunet,0.213,tabS_ece.csv,,descriptive
+ece_noiseS3_B_attunet,0.194,tabS_ece.csv,,descriptive
+ece_clean_resunet,0.167,tabS_ece.csv,,descriptive
+ece_noiseS3_resunet,0.229,tabS_ece.csv,,descriptive
+ece_noiseS3_B_resunet,0.242,tabS_ece.csv,,descriptive
+ece_clean_darunet,0.167,tabS_ece.csv,,descriptive
+ece_noiseS3_darunet,0.2,tabS_ece.csv,,descriptive
+ece_noiseS3_B_darunet,0.166,tabS_ece.csv,,descriptive
+ece_clean_swinunetr,0.166,tabS_ece.csv,,descriptive
+ece_noiseS3_swinunetr,0.181,tabS_ece.csv,,descriptive
+ece_noiseS3_B_swinunetr,0.124,tabS_ece.csv,,descriptive
+ece_n_sig_increase_A,30,tabS_delta_ece_tests.csv,of 30,descriptive
+ece_n_sig_decrease_A,0,tabS_delta_ece_tests.csv,of 30,descriptive
+ece_n_sig_increase_B,27,tabS_delta_ece_tests.csv,of 30,descriptive
+ece_n_sig_decrease_B,2,tabS_delta_ece_tests.csv,of 30,descriptive
+ece_n_sig_increase,30,tabS_delta_ece_tests.csv,"of 30, Scenario A",descriptive
+ece_brain_n_sig_increase_A,25/25,tabS_ece_brain.csv,"single corruptions, q < 0.05",descriptive
+ece_brain_n_sig_decrease_A,0/25,tabS_ece_brain.csv,"single corruptions, q < 0.05",descriptive
+ece_brain_n_sig_increase_B,15/15,tabS_ece_brain.csv,"single corruptions, q < 0.05",descriptive
+ece_brain_n_sig_decrease_B,0/15,tabS_ece_brain.csv,"single corruptions, q < 0.05",descriptive
+nfg_ratio_A_Noise,0.97,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_A_Motion,1.07,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_A_Bias,1.03,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_A_Gamma,1.03,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_A_Resolution,1.13,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_A_Combined,1.37,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Noise,1.66,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Motion,1.18,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Bias,1.81,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Gamma,3.63,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Resolution,1.13,tabS_fg_region_size.csv,,descriptive
+nfg_ratio_B_Combined,7.75,tabS_fg_region_size.csv,,descriptive
+cef_darunet_v1_clean,0.096,tabS_confident_errors.csv,,exploratory
+cef_darunet_v1_A_Noise,0.066,tabS_confident_errors.csv,,exploratory
+cef_darunet_v1_B_Noise,0.438,tabS_confident_errors.csv,,exploratory
+cef_darunet_1_clean,0.052,tabS_confident_errors.csv,,exploratory
+cef_darunet_1_A_Noise,0.047,tabS_confident_errors.csv,,exploratory
+cef_darunet_1_B_Noise,0.227,tabS_confident_errors.csv,,exploratory
+cef_darunet_nocbam_0_clean,0.048,tabS_confident_errors.csv,,exploratory
+cef_darunet_nocbam_0_A_Noise,0.031,tabS_confident_errors.csv,,exploratory
+cef_darunet_nocbam_0_B_Noise,0.671,tabS_confident_errors.csv,,exploratory
+cef_swinunetr_2_clean,0.049,tabS_confident_errors.csv,,exploratory
+cef_swinunetr_2_A_Noise,0.04,tabS_confident_errors.csv,,exploratory
+cef_swinunetr_2_B_Noise,0.151,tabS_confident_errors.csv,,exploratory
+cef_runs_B_noise_gt_clean,10/21,tabS_confident_errors.csv,,exploratory
+cef_runs_A_noise_gt_clean,0/21,tabS_confident_errors.csv,,exploratory
+cef_max_A_noise,0.047,tabS_confident_errors.csv,,exploratory
+cef_max_B_noise,0.671,tabS_confident_errors.csv,,exploratory
+ts_ece_brain_clean_unet_s0,0.0102→0.0324,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_unet_s0,0.0199→0.0398,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_unet_s0,0.11M→8.32M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_attunet_s0,0.0098→0.0349,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_attunet_s0,0.0210→0.0425,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_attunet_s0,0.11M→8.67M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_resunet_s0,0.0098→0.0426,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_resunet_s0,0.0221→0.0478,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_resunet_s0,0.11M→7.94M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_darunet_s0,0.0099→0.0309,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_darunet_s0,0.0196→0.0374,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_darunet_s0,0.11M→3.80M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_swinunetr_s0,0.0104→0.0413,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_swinunetr_s0,0.0206→0.0485,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_swinunetr_s0,0.11M→8.81M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_darunet_s1,0.0099→0.0349,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_darunet_s1,0.0205→0.0411,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_darunet_s1,0.11M→8.72M,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_clean_darunet_s2,0.0099→0.0371,tabS_temperature_scaling.csv,,descriptive
+ts_ece_brain_S3_darunet_s2,0.0206→0.0413,tabS_temperature_scaling.csv,,descriptive
+ts_nfg_clean_darunet_s2,0.11M→8.85M,tabS_temperature_scaling.csv,,descriptive
+ts_models_brain_ece_up_clean,7/7,tabS_temperature_scaling.csv,,descriptive
+ts_models_brain_ece_up_S3,7/7,tabS_temperature_scaling.csv,,descriptive
+abl_sign_agree_A_aspp,2,tabS_frozen_vs_retrained.csv,of 7,descriptive
+abl_sign_agree_A_cbam,5,tabS_frozen_vs_retrained.csv,of 7,descriptive
+abl_sign_agree_B_aspp,2,tabS_frozen_vs_retrained.csv,of 7,descriptive
+abl_sign_agree_B_cbam,6,tabS_frozen_vs_retrained.csv,of 7,descriptive
+abl_A_frozen_cbam_mean_Clean,-0.1526,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_NoiseS3,-0.1554,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_MotionS3,-0.1493,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_BiasS3,-0.1695,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_GammaS3,-0.1372,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_ResolutionS3,-0.1382,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_cbam_mean_CombinedS3,-0.1565,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_Clean,-0.1423,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_NoiseS3,-0.1388,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_MotionS3,-0.288,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_BiasS3,-0.0993,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_GammaS3,-0.2046,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_ResolutionS3,-0.3623,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_aspp_local_CombinedS3,-0.2132,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_Clean,-0.3843,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_NoiseS3,-0.3937,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_MotionS3,-0.4293,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_BiasS3,-0.3774,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_GammaS3,-0.4162,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_ResolutionS3,-0.416,tabS_ablation_tests.csv,,descriptive
+abl_A_frozen_both_CombinedS3,-0.3122,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_Clean,-0.0013,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_NoiseS3,0.0012,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_MotionS3,0.0003,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_BiasS3,0.0112,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_GammaS3,0.0032,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_ResolutionS3,-0.0004,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_noaspp_CombinedS3,0.0286,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_Clean,-0.0012,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_NoiseS3,-0.0142,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_MotionS3,-0.0033,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_BiasS3,-0.0051,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_GammaS3,-0.0157,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_ResolutionS3,0.0,tabS_ablation_tests.csv,,descriptive
+abl_A_retrained_darunet_nocbam_CombinedS3,0.0036,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_Clean,-0.1526,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_NoiseS3,-0.1364,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_MotionS3,-0.1506,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_BiasS3,-0.1455,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_GammaS3,-0.145,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_ResolutionS3,-0.1484,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_cbam_mean_CombinedS3,-0.0687,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_Clean,-0.1423,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_NoiseS3,-0.0478,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_MotionS3,-0.3132,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_BiasS3,-0.102,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_GammaS3,-0.2,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_ResolutionS3,-0.3877,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_aspp_local_CombinedS3,-0.1515,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_Clean,-0.3843,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_NoiseS3,-0.3161,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_MotionS3,-0.441,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_BiasS3,-0.3402,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_GammaS3,-0.3486,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_ResolutionS3,-0.4294,tabS_ablation_tests.csv,,descriptive
+abl_B_frozen_both_CombinedS3,-0.181,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_Clean,-0.0013,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_NoiseS3,0.0765,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_MotionS3,0.0003,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_BiasS3,0.027,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_GammaS3,0.0411,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_ResolutionS3,-0.0002,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_noaspp_CombinedS3,0.0963,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_Clean,-0.0012,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_NoiseS3,-0.1245,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_MotionS3,-0.0031,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_BiasS3,-0.0177,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_GammaS3,-0.0178,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_ResolutionS3,0.0027,tabS_ablation_tests.csv,,descriptive
+abl_B_retrained_darunet_nocbam_CombinedS3,-0.0185,tabS_ablation_tests.csv,,descriptive
+abl_clean_A_aspp_local,-0.142,tab06_ablation.csv,,descriptive
+abl_clean_A_cbam_mean,-0.153,tab06_ablation.csv,,descriptive
+abl_clean_A_darunet_noaspp,-0.001,tab06_ablation.csv,,descriptive
+abl_clean_A_darunet_nocbam,-0.001,tab06_ablation.csv,,descriptive
+abl_clean_B_aspp_local,-0.142,tab06_ablation.csv,,descriptive
+abl_clean_B_cbam_mean,-0.153,tab06_ablation.csv,,descriptive
+abl_clean_B_darunet_noaspp,-0.001,tab06_ablation.csv,,descriptive
+abl_clean_B_darunet_nocbam,-0.001,tab06_ablation.csv,,descriptive
+cam_r_gclc_clean_mean_bottleneck,0.03,tabS_cam.csv,mean over models,descriptive
+cam_r_gclc_clean_mean_skipfusion,0.17,tabS_cam.csv,mean over models,descriptive
+v1_dar_noiseS3_docx,0.6156,tabS_phase3_bridge.csv,,descriptive
+v1_dar_noiseS3_v20,0.6156,tabS_phase3_bridge.csv,,descriptive
+v1_dar_noiseS3_v21,0.8275,tabS_phase3_bridge.csv,,descriptive
+v1_dar_clean,0.8499,tabS_phase3_bridge.csv,,descriptive
+v1_dar_ece_clean_v20,0.174,rows_v1 (Run A / NB04),,descriptive
+v1_dar_ece_noiseS3_v20,0.393,rows_v1 (Run A / NB04),,descriptive
+v1_dar_ece_clean_v21,0.174,rows_v1 (Run A / NB04),,descriptive
+v1_dar_ece_noiseS3_v21,0.205,rows_v1 (Run A / NB04),,descriptive
+outcome_v21,C,tabS_noise_collapse_outcome.csv,0/3 DAR seeds; 0/12 other runs,pre-specified
+outcome_v20,B,tabS_noise_collapse_outcome.csv,1/3 DAR seeds; 1/12 other runs,pre-specified
+ext_africa_max_r,0.585,cohorts.csv,,pre-specified
+ext_africa_max_label_dice,0.78,cohorts.csv,,pre-specified
+ext_n_brats21_primary,886,tabS_external_cohorts.csv,,pre-specified
+ext_n_africa,95,tabS_external_cohorts.csv,,pre-specified
+ext_n_brats21_dup_primary,365,tabS_external_cohorts.csv,,pre-specified
+ext_dice_internal_unet,0.8728,tabS_external_performance.csv,,pre-specified
+ext_dice_internal_attunet,0.878,tabS_external_performance.csv,,pre-specified
+ext_dice_internal_resunet,0.8672,tabS_external_performance.csv,,pre-specified
+ext_dice_internal_darunet,0.875,tabS_external_performance.csv,,pre-specified
+ext_dice_internal_swinunetr,0.8725,tabS_external_performance.csv,,pre-specified
+ext_dice_brats21_unet,0.8925,tabS_external_performance.csv,,pre-specified
+ext_dice_brats21_attunet,0.8905,tabS_external_performance.csv,,pre-specified
+ext_dice_brats21_resunet,0.891,tabS_external_performance.csv,,pre-specified
+ext_dice_brats21_darunet,0.8919,tabS_external_performance.csv,,pre-specified
+ext_dice_brats21_swinunetr,0.8851,tabS_external_performance.csv,,pre-specified
+ext_dice_africa_unet,0.8653,tabS_external_performance.csv,,pre-specified
+ext_dice_africa_attunet,0.8625,tabS_external_performance.csv,,pre-specified
+ext_dice_africa_resunet,0.8586,tabS_external_performance.csv,,pre-specified
+ext_dice_africa_darunet,0.8619,tabS_external_performance.csv,,pre-specified
+ext_dice_africa_swinunetr,0.8318,tabS_external_performance.csv,,pre-specified
+ext_rank_tau_brats21,0.0,section S19 output,,pre-specified
+ext_rank_tau_africa,0.4,section S19 output,,pre-specified
+qgrad_flair_median_brats21,0.458,fig09_external,,descriptive
+qnoise_flair_median_brats21,0.067,fig09_external,,descriptive
+qgrad_flair_median_africa,0.299,fig09_external,,descriptive
+qnoise_flair_median_africa,0.021,fig09_external,,descriptive
+qgrad_flair_median_internal_Clean0,0.43,qindex_internal.csv,,descriptive
+qgrad_flair_median_internal_Resolution1,0.287,qindex_internal.csv,,descriptive
+qgrad_flair_median_internal_Resolution2,0.239,qindex_internal.csv,,descriptive
+auroc_var_range_A,0.83–0.92,tabS_failure_detection.csv,,exploratory
+auroc_var_A_unet,0.85,tabS_failure_detection.csv,,exploratory
+silent_A_unet,3/67 (3),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_A_attunet,0.852,tabS_failure_detection.csv,,exploratory
+silent_A_attunet,2/67 (2),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_A_resunet,0.833,tabS_failure_detection.csv,,exploratory
+silent_A_resunet,18/67 (7),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_A_darunet,0.853,tabS_failure_detection.csv,,exploratory
+silent_A_darunet,3/67 (3),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_A_swinunetr,0.922,tabS_failure_detection.csv,,exploratory
+silent_A_swinunetr,0/67 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_range_B,0.89–0.96,tabS_failure_detection.csv,,exploratory
+auroc_var_B_unet,0.958,tabS_failure_detection.csv,,exploratory
+silent_B_unet,0/67 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_B_attunet,0.891,tabS_failure_detection.csv,,exploratory
+silent_B_attunet,0/67 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_B_resunet,0.933,tabS_failure_detection.csv,,exploratory
+silent_B_resunet,9/67 (2),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_B_darunet,0.916,tabS_failure_detection.csv,,exploratory
+silent_B_darunet,1/67 (1),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_B_swinunetr,0.914,tabS_failure_detection.csv,,exploratory
+silent_B_swinunetr,0/67 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_range_brats21,0.86–0.89,tabS_failure_detection.csv,,exploratory
+auroc_var_brats21_unet,0.869,tabS_failure_detection.csv,,exploratory
+silent_brats21_unet,0/45 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_brats21_attunet,0.886,tabS_failure_detection.csv,,exploratory
+silent_brats21_attunet,0/45 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_brats21_resunet,0.864,tabS_failure_detection.csv,,exploratory
+silent_brats21_resunet,0/45 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_brats21_darunet,0.875,tabS_failure_detection.csv,,exploratory
+silent_brats21_darunet,0/45 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_brats21_swinunetr,0.875,tabS_failure_detection.csv,,exploratory
+silent_brats21_swinunetr,0/45 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_range_africa,0.84–0.93,tabS_failure_detection.csv,,exploratory
+auroc_var_africa_unet,0.884,tabS_failure_detection.csv,,exploratory
+silent_africa_unet,1/5 (1),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_africa_attunet,0.837,tabS_failure_detection.csv,,exploratory
+silent_africa_attunet,1/5 (1),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_africa_resunet,0.926,tabS_failure_detection.csv,,exploratory
+silent_africa_resunet,0/5 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_africa_darunet,0.883,tabS_failure_detection.csv,,exploratory
+silent_africa_darunet,0/5 (0),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+auroc_var_africa_swinunetr,0.871,tabS_failure_detection.csv,,exploratory
+silent_africa_swinunetr,1/5 (1),tabS_failure_detection.csv,Dice<0.50 among 5% lowest variance (distinct units),exploratory
+shared_miss_A_unet,"patient 309: Dice 0.000 (clean 0.884), variance 0.00052",tabS_failure_detection.csv,,exploratory
+shared_miss_A_resunet,"patient 325: Dice 0.000 (clean 0.000), variance 0.00005",tabS_failure_detection.csv,,exploratory
+shared_miss_B_resunet,"patient 325: Dice 0.000 (clean 0.000), variance 0.00006",tabS_failure_detection.csv,,exploratory
+cam_dars1_noiseB_d_dice,-0.255,tabS_cam_trust.csv,,exploratory
+cam_dars1_noiseB_mass,0.37→0.36,tabS_cam_trust.csv,,exploratory
+cam_abs_dmass_max_when_drop_ge_010,0.085,tabS_cam_trust.csv,20 run-conditions with ΔDice ≤ −0.10,exploratory
+cam_spearman_ddice_dmass,-0.08,tabS_cam_trust.csv,42 run-conditions,exploratory

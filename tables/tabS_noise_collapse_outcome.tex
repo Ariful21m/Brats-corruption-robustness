@@ -1,0 +1,44 @@
+\begin{table}[t]
+\centering
+\caption{Noise S3 outcome of every training run in both scenarios. A run collapses when its mean Dice (74 patients) falls by at least 0.10; the original DAR-UNet checkpoint lost 0.23 in Phase 3.}
+\label{tab:tabS_noise_collapse_outcome}
+\small
+\begin{tabular}{l l l l l l}
+\toprule
+Scenario & Run & Clean Dice & Noise S3 Dice & Dice drop & Collapse (drop ≥ 0.10) \\
+\midrule
+Scenario A (brain only) & U-Net s0 & 0.871 & 0.830 & 0.041 & False \\
+Scenario A (brain only) & U-Net s1 & 0.876 & 0.847 & 0.029 & False \\
+Scenario A (brain only) & U-Net s2 & 0.872 & 0.853 & 0.019 & False \\
+Scenario A (brain only) & Attention U-Net s0 & 0.882 & 0.848 & 0.034 & False \\
+Scenario A (brain only) & Attention U-Net s1 & 0.876 & 0.847 & 0.029 & False \\
+Scenario A (brain only) & Attention U-Net s2 & 0.875 & 0.832 & 0.043 & False \\
+Scenario A (brain only) & ResUNet s0 & 0.867 & 0.830 & 0.037 & False \\
+Scenario A (brain only) & ResUNet s1 & 0.868 & 0.829 & 0.039 & False \\
+Scenario A (brain only) & ResUNet s2 & 0.867 & 0.820 & 0.047 & False \\
+Scenario A (brain only) & DAR-UNet s0 & 0.875 & 0.846 & 0.029 & False \\
+Scenario A (brain only) & DAR-UNet s1 & 0.873 & 0.848 & 0.025 & False \\
+Scenario A (brain only) & DAR-UNet s2 & 0.877 & 0.847 & 0.030 & False \\
+Scenario A (brain only) & SwinUNETR s0 & 0.875 & 0.854 & 0.021 & False \\
+Scenario A (brain only) & SwinUNETR s1 & 0.871 & 0.860 & 0.011 & False \\
+Scenario A (brain only) & SwinUNETR s2 & 0.872 & 0.853 & 0.019 & False \\
+Scenario A (brain only) & DAR-UNet (original) & 0.850 & 0.828 & 0.022 & False \\
+Scenario B (whole image) & U-Net s0 & 0.871 & 0.835 & 0.036 & False \\
+Scenario B (whole image) & U-Net s1 & 0.876 & 0.848 & 0.027 & False \\
+Scenario B (whole image) & U-Net s2 & 0.872 & 0.854 & 0.018 & False \\
+Scenario B (whole image) & Attention U-Net s0 & 0.882 & 0.861 & 0.021 & False \\
+Scenario B (whole image) & Attention U-Net s1 & 0.876 & 0.844 & 0.032 & False \\
+Scenario B (whole image) & Attention U-Net s2 & 0.875 & 0.844 & 0.032 & False \\
+Scenario B (whole image) & ResUNet s0 & 0.867 & 0.809 & 0.058 & False \\
+Scenario B (whole image) & ResUNet s1 & 0.868 & 0.829 & 0.039 & False \\
+Scenario B (whole image) & ResUNet s2 & 0.867 & 0.816 & 0.051 & False \\
+Scenario B (whole image) & DAR-UNet s0 & 0.875 & 0.845 & 0.031 & False \\
+Scenario B (whole image) & DAR-UNet s1 & 0.873 & 0.618 & 0.255 & True \\
+Scenario B (whole image) & DAR-UNet s2 & 0.877 & 0.858 & 0.019 & False \\
+Scenario B (whole image) & SwinUNETR s0 & 0.875 & 0.779 & 0.096 & False \\
+Scenario B (whole image) & SwinUNETR s1 & 0.871 & 0.835 & 0.036 & False \\
+Scenario B (whole image) & SwinUNETR s2 & 0.872 & 0.720 & 0.152 & True \\
+Scenario B (whole image) & DAR-UNet (original) & 0.850 & 0.616 & 0.234 & True \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795623258.877897     127 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+16:15:14 audit: BraTS 2020 369 | BraTS 2021 1251 | BraTS-Africa glioma 95
+16:15:22 audit brats21: orientation fix (False, 0, False) (brain-mask Dice with the template mask, as read: [0.916, 0.918, 0.883, 0.852, 0.875, 0.888])
+16:15:40 audit africa: orientation fix (False, 0, False) (brain-mask Dice with the template mask, as read: [0.947, 0.899, 0.886, 0.919, 0.93, 0.929])
+16:22:26 audit: BraTS 2020 descriptors done
+16:24:03   audit brats21: 100/1251
+16:25:51   audit brats21: 200/1251
+16:27:41   audit brats21: 300/1251
+16:29:43   audit brats21: 400/1251
+16:31:20   audit brats21: 500/1251
+16:33:19   audit brats21: 600/1251
+16:35:06   audit brats21: 700/1251
+16:36:58   audit brats21: 800/1251
+16:38:43   audit brats21: 900/1251
+16:40:26   audit brats21: 1000/1251
+16:42:22   audit brats21: 1100/1251
+16:44:18   audit brats21: 1200/1251
+16:49:49 audit africa: 95 cases | duplicates of BraTS 2020: 0 (distinct 2020 cases 0; min r nan, min Dice nan) | retained 95 (max r 0.585, max Dice 0.780) | to infer 95 | errors 0
+16:49:49 audit africa: r histogram [93, 2, 0, 0, 0, 0, 0, 0, 0, 0] for bins <.5 .5 .6 .7 .8 .85 .9 .95 .97 .99 1
+16:49:49 audit brats21: 1251 cases | duplicates of BraTS 2020: 358 (distinct 2020 cases 358; min r 0.908, min Dice 0.951) | retained 893 (max r 0.894, max Dice 0.966) | to infer 895 | errors 0
+16:49:49 audit brats21: r histogram [707, 133, 46, 4, 1, 2, 2, 0, 0, 356] for bins <.5 .5 .6 .7 .8 .85 .9 .95 .97 .99 1
+16:49:49 AUDIT DONE

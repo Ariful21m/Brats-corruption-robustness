@@ -1,0 +1,1 @@
+External validation. (a) FLAIR image-quality measures for the external cases and simulated damage conditions. (b) Mean whole-tumor Dice per architecture on the internal test set and the external datasets. Error bars show 95% confidence intervals.

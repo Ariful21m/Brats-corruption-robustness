@@ -1,0 +1,16 @@
+Rule,Architecture,BraTS 2021 Dice,n
+primary (r > 0.90 or Dice > 0.85),U-Net,0.8925,886
+primary (r > 0.90 or Dice > 0.85),Attention U-Net,0.8905,886
+primary (r > 0.90 or Dice > 0.85),ResUNet,0.891,886
+primary (r > 0.90 or Dice > 0.85),DAR-UNet,0.8919,886
+primary (r > 0.90 or Dice > 0.85),SwinUNETR,0.8851,886
+r only (r > 0.90),U-Net,0.8929,893
+r only (r > 0.90),Attention U-Net,0.8909,893
+r only (r > 0.90),ResUNet,0.8914,893
+r only (r > 0.90),DAR-UNet,0.8923,893
+r only (r > 0.90),SwinUNETR,0.8856,893
+strict (r > 0.75 or Dice > 0.75),U-Net,0.8885,828
+strict (r > 0.75 or Dice > 0.75),Attention U-Net,0.8865,828
+strict (r > 0.75 or Dice > 0.75),ResUNet,0.887,828
+strict (r > 0.75 or Dice > 0.75),DAR-UNet,0.8879,828
+strict (r > 0.75 or Dice > 0.75),SwinUNETR,0.8806,828

@@ -1,0 +1,21 @@
+[darunet_nocbam s0] epoch 1/20 loss 1.3384 | val WT 0.8665 TC 0.7211 ET 0.7308 | best 0.8665 | 6.4 min
+[darunet_nocbam s0] epoch 2/20 loss 0.4539 | val WT 0.9002 TC 0.8123 ET 0.7718 | best 0.9002 | 6.5 min
+[darunet_nocbam s0] epoch 3/20 loss 0.3320 | val WT 0.9073 TC 0.8241 ET 0.7967 | best 0.9073 | 6.5 min
+[darunet_nocbam s0] epoch 4/20 loss 0.2964 | val WT 0.9133 TC 0.8320 ET 0.8073 | best 0.9133 | 6.5 min
+[darunet_nocbam s0] epoch 5/20 loss 0.2733 | val WT 0.9155 TC 0.8389 ET 0.8079 | best 0.9155 | 6.5 min
+[darunet_nocbam s0] epoch 6/20 loss 0.2606 | val WT 0.9169 TC 0.8414 ET 0.8026 | best 0.9169 | 6.6 min
+[darunet_nocbam s0] epoch 7/20 loss 0.2451 | val WT 0.9181 TC 0.8412 ET 0.8031 | best 0.9181 | 6.6 min
+[darunet_nocbam s0] epoch 8/20 loss 0.2363 | val WT 0.9177 TC 0.8350 ET 0.8124 | best 0.9181 | 6.5 min
+[darunet_nocbam s0] epoch 9/20 loss 0.2273 | val WT 0.9171 TC 0.8405 ET 0.7830 | best 0.9181 | 6.5 min
+[darunet_nocbam s0] epoch 10/20 loss 0.2196 | val WT 0.9173 TC 0.8500 ET 0.7842 | best 0.9181 | 6.7 min
+[darunet_nocbam s0] epoch 11/20 loss 0.2121 | val WT 0.9171 TC 0.8541 ET 0.7811 | best 0.9181 | 6.7 min
+[darunet_nocbam s0] epoch 12/20 loss 0.2056 | val WT 0.9210 TC 0.8501 ET 0.8113 | best 0.9210 | 6.7 min
+[darunet_nocbam s0] epoch 13/20 loss 0.2026 | val WT 0.9202 TC 0.8529 ET 0.7867 | best 0.9210 | 6.6 min
+[darunet_nocbam s0] epoch 14/20 loss 0.1964 | val WT 0.9201 TC 0.8495 ET 0.7834 | best 0.9210 | 6.6 min
+[darunet_nocbam s0] epoch 15/20 loss 0.1930 | val WT 0.9210 TC 0.8522 ET 0.7870 | best 0.9210 | 6.8 min
+[darunet_nocbam s0] epoch 16/20 loss 0.1909 | val WT 0.9201 TC 0.8508 ET 0.7850 | best 0.9210 | 6.7 min
+[darunet_nocbam s0] epoch 17/20 loss 0.1893 | val WT 0.9201 TC 0.8505 ET 0.7820 | best 0.9210 | 6.8 min
+[darunet_nocbam s0] epoch 18/20 loss 0.1876 | val WT 0.9206 TC 0.8516 ET 0.7860 | best 0.9210 | 6.8 min
+[darunet_nocbam s0] epoch 19/20 loss 0.1870 | val WT 0.9205 TC 0.8506 ET 0.7843 | best 0.9210 | 6.9 min
+[darunet_nocbam s0] epoch 20/20 loss 0.1858 | val WT 0.9211 TC 0.8511 ET 0.7851 | best 0.9211 | 6.9 min
+finished /kaggle/working/runs/darunet_nocbam_s0 best val WT 0.9211

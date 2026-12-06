@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Summary of reliability results. Trust-related findings for the 21 retrained runs in both testing scenarios. Scenario A corrupts the brain only and Scenario B the whole image; rows on ensembles, failure detection and attribution are exploratory.}
+\label{tab:tab04_trust_profile}
+\small
+\begin{tabular}{l l l l}
+\toprule
+Question & Scenario A (brain only) & Scenario B (whole image) & Evidence \\
+\midrule
+How many of the 21 runs lose ≥ 0.10 Dice under at least one single corruption at S3? & 18/21 (95\% CI 0.64–0.97) & 21/21 (95\% CI 0.84–1.00) & Table 5 \\
+Under Noise S3, how many runs lose ≥ 0.10 Dice? & 0/21 (95\% CI 0.00–0.16); drop range 0.011–0.047 & 4/21 (95\% CI 0.05–0.42); drop range 0.016–0.445 & Table 5, Figure 4 \\
+Does validation Dice predict the size of a run's Noise S3 drop? (Spearman) & ρ = +0.11 (p = 0.642) & ρ = -0.23 (p = 0.311) & Table S9 \\
+Does the architecture explain the Noise S3 drop of a run? (η², ω², permutation p) & η² = 0.67, ω² = +0.52 (p = 0.019) & η² = 0.27, ω² = -0.03 (p = 0.419) & Table S9 \\
+When one of three seeds drops ≥ 0.10 under a single corruption at S3, does the 3-seed ensemble stay below 0.10? & 1/1 cases & 3/3 cases & Figure 8c \\
+When two of three seeds drop ≥ 0.10, does the ensemble stay below 0.10? & 0/1 cases & 0/4 cases & Figure 8c \\
+Pre-specified DAR-UNet comparisons significant (q < 0.05, of 24); seed-consistent & 8; 3 & 18; 8 & Table 6 \\
+Foreground ECE higher at S3 than on clean data (architecture × single corruption, q < 0.05) & 25/25 & 22/25 & Figure 7d \\
+In-brain ECE (the same voxels in every condition) higher at S3 (q < 0.05) & 25/25 & 15/15 (Noise, Bias, Gamma) & Table S17 \\
+Confident-error fraction (p ≥ 0.9 voxels outside the tumor), median of 21 runs: clean → worst single corruption at S3 & 0.051 → 0.135 (Resolution); max run 0.154 & 0.051 → 0.200 (Gamma); max run 0.931 & Figure 7e \\
+Does ensemble disagreement separate failures from successes? (AUROC, 5 architectures) & 0.83–0.92 & 0.89–0.96 & Figure 8a \\
+Silent failures: Dice < 0.50 among the 5\% most confident patient-conditions (sum of 5 architectures) & 26/335 (15 patient-architecture pairs) & 10/335 (3 patient-architecture pairs) & Table S20 \\
+Do attribution maps change when a run loses ≥ 0.10 Dice? (largest |$\Delta$ Layer-CAM mass in tumor|) & 0.085 over 6 run-conditions; mass in tumor stays 0.38–0.47 & 0.068 over 14 run-conditions; mass in tumor stays 0.18–0.52 & Figure 8d \\
+Does masking the output to the brain recover the Scenario A result? (B - A after masking, S3) & not applicable (background is clean) & residual -0.101 to +0.007; |residual| > 0.05 in 2/15 (DAR-UNet Gamma, SwinUNETR Gamma) & Figure 5e \\
+\bottomrule
+\end{tabular}
+\end{table}

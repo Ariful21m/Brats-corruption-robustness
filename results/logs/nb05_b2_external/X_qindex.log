@@ -1,0 +1,10 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795625417.564016     133 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+17:04:55 qindex: 10/74 test patients
+17:16:30 qindex: 20/74 test patients
+17:30:38 qindex: 30/74 test patients
+17:47:41 qindex: 40/74 test patients
+18:05:06 qindex: 50/74 test patients
+18:22:30 qindex: 60/74 test patients
+18:39:06 qindex: 70/74 test patients
+18:46:10 QINDEX DONE

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{BraTS 2021 whole-tumor Dice of each architecture under the three overlap-exclusion rules. Seed-averaged Dice; n: BraTS 2021 cases kept by each rule.}
+\label{tab:tabS_external_rule_sensitivity}
+\small
+\begin{tabular}{l l l l}
+\toprule
+Rule & Architecture & BraTS 2021 Dice & n \\
+\midrule
+primary (r > 0.90 or Dice > 0.85) & U-Net & 0.892 & 886 \\
+primary (r > 0.90 or Dice > 0.85) & Attention U-Net & 0.890 & 886 \\
+primary (r > 0.90 or Dice > 0.85) & ResUNet & 0.891 & 886 \\
+primary (r > 0.90 or Dice > 0.85) & DAR-UNet & 0.892 & 886 \\
+primary (r > 0.90 or Dice > 0.85) & SwinUNETR & 0.885 & 886 \\
+r only (r > 0.90) & U-Net & 0.893 & 893 \\
+r only (r > 0.90) & Attention U-Net & 0.891 & 893 \\
+r only (r > 0.90) & ResUNet & 0.891 & 893 \\
+r only (r > 0.90) & DAR-UNet & 0.892 & 893 \\
+r only (r > 0.90) & SwinUNETR & 0.886 & 893 \\
+strict (r > 0.75 or Dice > 0.75) & U-Net & 0.888 & 828 \\
+strict (r > 0.75 or Dice > 0.75) & Attention U-Net & 0.886 & 828 \\
+strict (r > 0.75 or Dice > 0.75) & ResUNet & 0.887 & 828 \\
+strict (r > 0.75 or Dice > 0.75) & DAR-UNet & 0.888 & 828 \\
+strict (r > 0.75 or Dice > 0.75) & SwinUNETR & 0.881 & 828 \\
+\bottomrule
+\end{tabular}
+\end{table}

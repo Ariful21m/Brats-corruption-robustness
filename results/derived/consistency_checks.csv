@@ -1,0 +1,16 @@
+check,result,detail
+C1 NB04 clean rows = Run A clean rows,PASS,"2072 rows, max |diff| 0.0"
+C2 NB04 whole-image rows = Run A rows,PASS,"3330 rows, voxel counts and Dice identical (max |diff| 0.0), |ΔECE| 5.4e-07 (GPU float summation)"
+C3 B2 ablation clean rows = Run B,PASS,"888 rows, max |ΔDice| 0.0"
+C3 B2 mc clean rows = Run B,PASS,"222 rows, max |ΔDice| 0.0"
+C4 intact ablation = NB04 DAR-UNet rows,PASS,"1554 rows, max |ΔDice| 0.00e+00"
+C5 temperature-scaling raw rows = NB04 rows,PASS,"3626 rows, |ΔDice| 0.0e+00, |ΔECE| 1.5e-06"
+C6 completeness,PASS,"74 patients, 0 duplicates, conditions per model [19]"
+C7 Gate N exact and external cohorts complete,PASS,"norm slice_zscore_all, channels ['flair', 't1', 't1ce', 't2'], cohorts {'africa': 95, 'brats21': 1251}, cases inferred 990"
+"C14 Scenarios A and B identical inside the brain (Figure 2 patient, whole volume, all corruptions at S3)",PASS,max |B − A| inside the brain = 0.0
+C11 recomputed Dice (Figure 6) = stored rows,PASS,"patient 97, 20 rows compared, max |ΔDice| 0.0000 (SwinUNETR s2 Noise S3, A: recomputed 0.9484, stored 0.9484; cuda)"
+C8 Phase 3 Noise/Resolution/clean values reproduced in Scenario B,PASS,max |diff| 0.0009
+C12 every manuscript item produced and every produced item mapped,PASS,missing []; unmapped []
+C13 every ledger number carries an analysis tag,PASS,583 numbers; untagged or unknown: []
+C9 headline numbers recomputed from raw rows,PASS,5/5 agree
+C10 Phase 3 DAR-UNet Noise S3 reproduced in Scenario B,PASS,Phase 3 0.6156; Scenario B 0.6156; Scenario A 0.8275

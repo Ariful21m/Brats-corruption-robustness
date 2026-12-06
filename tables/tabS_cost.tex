@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Inference cost and accuracy of each architecture on one Tesla T4 GPU. Batch 32, mixed precision, 18 volumes; mean S3: mean Dice over the six corruptions at severity 3.}
+\label{tab:tabS_cost}
+\small
+\begin{tabular}{l l l l l l l l}
+\toprule
+Architecture & Parameters (M) & GFLOPs per slice & ms per slice & Slices per s & Peak memory (GB) & Clean Dice & Mean S3 Dice \\
+\midrule
+U-Net & 7.760 & 21.300 & 2.730 & 367 & 2.000 & 0.873 & 0.773 \\
+Attention U-Net & 31.390 & 86.600 & 8.190 & 122 & 3.420 & 0.878 & 0.775 \\
+ResUNet & 32.430 & 89.500 & 8.880 & 113 & 3.660 & 0.867 & 0.751 \\
+DAR-UNet & 9.570 & 23.100 & 4.550 & 220 & 2.010 & 0.875 & 0.776 \\
+SwinUNETR & 25.140 & 36.100 & 14.020 & 71 & 3.130 & 0.873 & 0.786 \\
+DAR-UNet -ASPP & 8.130 & 22.500 & 4.440 & 225 & 2.140 & 0.874 & 0.783 \\
+DAR-UNet -CBAM & 9.560 & 23.000 & 3.660 & 273 & 2.150 & 0.874 & 0.770 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,54 @@
+\begin{table}[t]
+\centering
+\caption{Do attribution maps reveal a failure? Change in Dice and in Layer-CAM mass inside the tumor from clean data to S3. Bottleneck; two largest tumor slices per patient; seven runs with attribution maps. Exploratory.}
+\label{tab:tabS_cam_trust}
+\small
+\begin{tabular}{l l l l l l l l}
+\toprule
+Scenario & Run & Corruption (S3) & $\Delta$Dice (S3 - clean) & Layer-CAM mass in GT, clean → S3 & $\Delta$ mass [95\% CI] & q (BH, 42) & $\Delta$ pointing hit \\
+\midrule
+Scenario A (brain only) & U-Net s0 & Noise & -0.041 & 0.45 → 0.46 & +0.005 [-0.009, +0.017] & 0.691 & 0.010 \\
+Scenario A (brain only) & U-Net s0 & Bias & -0.047 & 0.45 → 0.46 & +0.011 [-0.003, +0.026] & 0.400 & 0.010 \\
+Scenario A (brain only) & U-Net s0 & Gamma & -0.116 & 0.45 → 0.47 & +0.022 [-0.003, +0.049] & 0.595 & -0.010 \\
+Scenario A (brain only) & Attention U-Net s0 & Noise & -0.034 & 0.42 → 0.44 & +0.014 [+0.004, +0.023] & 0.006 & 0.020 \\
+Scenario A (brain only) & Attention U-Net s0 & Bias & -0.056 & 0.42 → 0.43 & +0.005 [-0.010, +0.021] & 0.873 & -0.030 \\
+Scenario A (brain only) & Attention U-Net s0 & Gamma & -0.147 & 0.42 → 0.46 & +0.041 [+0.018, +0.065] & 0.014 & -0.020 \\
+Scenario A (brain only) & ResUNet s0 & Noise & -0.037 & 0.53 → 0.51 & -0.017 [-0.032, -0.003] & 0.056 & -0.010 \\
+Scenario A (brain only) & ResUNet s0 & Bias & -0.067 & 0.53 → 0.53 & -0.005 [-0.036, +0.024] & 0.904 & -0.050 \\
+Scenario A (brain only) & ResUNet s0 & Gamma & -0.185 & 0.53 → 0.45 & -0.085 [-0.135, -0.036] & 0.024 & -0.180 \\
+Scenario A (brain only) & DAR-UNet s0 & Noise & -0.029 & 0.33 → 0.36 & +0.031 [+0.017, +0.046] & <0.001 & 0.090 \\
+Scenario A (brain only) & DAR-UNet s0 & Bias & -0.052 & 0.33 → 0.36 & +0.037 [+0.018, +0.057] & <0.001 & 0.090 \\
+Scenario A (brain only) & DAR-UNet s0 & Gamma & -0.118 & 0.33 → 0.38 & +0.052 [+0.027, +0.078] & 0.005 & 0.010 \\
+Scenario A (brain only) & SwinUNETR s0 & Noise & -0.021 & 0.18 → 0.18 & +0.003 [+0.000, +0.005] & 0.152 & 0.010 \\
+Scenario A (brain only) & SwinUNETR s0 & Bias & -0.053 & 0.18 → 0.18 & +0.005 [-0.002, +0.011] & 0.369 & 0.040 \\
+Scenario A (brain only) & SwinUNETR s0 & Gamma & -0.080 & 0.18 → 0.19 & +0.011 [+0.002, +0.021] & 0.176 & 0.010 \\
+Scenario A (brain only) & DAR-UNet s1 & Noise & -0.025 & 0.37 → 0.40 & +0.029 [+0.016, +0.042] & <0.001 & 0.080 \\
+Scenario A (brain only) & DAR-UNet s1 & Bias & -0.056 & 0.37 → 0.40 & +0.026 [+0.009, +0.043] & 0.005 & 0.070 \\
+Scenario A (brain only) & DAR-UNet s1 & Gamma & -0.133 & 0.37 → 0.42 & +0.049 [+0.019, +0.079] & 0.030 & 0.060 \\
+Scenario A (brain only) & DAR-UNet s2 & Noise & -0.030 & 0.33 → 0.36 & +0.027 [+0.015, +0.038] & <0.001 & 0.080 \\
+Scenario A (brain only) & DAR-UNet s2 & Bias & -0.063 & 0.33 → 0.36 & +0.031 [+0.009, +0.052] & 0.003 & 0.120 \\
+Scenario A (brain only) & DAR-UNet s2 & Gamma & -0.121 & 0.33 → 0.38 & +0.047 [+0.015, +0.081] & 0.075 & 0.090 \\
+Scenario B (whole image) & U-Net s0 & Noise & -0.036 & 0.45 → 0.46 & +0.003 [-0.011, +0.017] & 0.756 & 0.030 \\
+Scenario B (whole image) & U-Net s0 & Bias & -0.130 & 0.45 → 0.46 & +0.011 [-0.003, +0.026] & 0.392 & -0.010 \\
+Scenario B (whole image) & U-Net s0 & Gamma & -0.277 & 0.45 → 0.47 & +0.021 [-0.004, +0.048] & 0.607 & -0.030 \\
+Scenario B (whole image) & Attention U-Net s0 & Noise & -0.021 & 0.42 → 0.42 & -0.004 [-0.012, +0.005] & 0.189 & -0.030 \\
+Scenario B (whole image) & Attention U-Net s0 & Bias & -0.112 & 0.42 → 0.43 & +0.005 [-0.010, +0.021] & 0.891 & -0.030 \\
+Scenario B (whole image) & Attention U-Net s0 & Gamma & -0.284 & 0.42 → 0.46 & +0.033 [+0.010, +0.058] & 0.114 & 0.000 \\
+Scenario B (whole image) & ResUNet s0 & Noise & -0.058 & 0.53 → 0.53 & +0.001 [-0.025, +0.025] & 0.756 & 0.010 \\
+Scenario B (whole image) & ResUNet s0 & Bias & -0.220 & 0.53 → 0.52 & -0.007 [-0.038, +0.023] & 0.873 & -0.050 \\
+Scenario B (whole image) & ResUNet s0 & Gamma & -0.534 & 0.53 → 0.46 & -0.068 [-0.122, -0.014] & 0.155 & -0.200 \\
+Scenario B (whole image) & DAR-UNet s0 & Noise & -0.031 & 0.33 → 0.36 & +0.030 [+0.017, +0.041] & <0.001 & 0.060 \\
+Scenario B (whole image) & DAR-UNet s0 & Bias & -0.081 & 0.33 → 0.36 & +0.037 [+0.018, +0.058] & <0.001 & 0.090 \\
+Scenario B (whole image) & DAR-UNet s0 & Gamma & -0.123 & 0.33 → 0.38 & +0.054 [+0.029, +0.079] & 0.003 & 0.010 \\
+Scenario B (whole image) & SwinUNETR s0 & Noise & -0.096 & 0.18 → 0.18 & +0.003 [-0.000, +0.006] & 0.307 & 0.070 \\
+Scenario B (whole image) & SwinUNETR s0 & Bias & -0.277 & 0.18 → 0.18 & +0.004 [-0.002, +0.010] & 0.399 & 0.030 \\
+Scenario B (whole image) & SwinUNETR s0 & Gamma & -0.183 & 0.18 → 0.19 & +0.011 [+0.001, +0.021] & 0.173 & 0.030 \\
+Scenario B (whole image) & DAR-UNet s1 & Noise & -0.255 & 0.37 → 0.36 & -0.009 [-0.023, +0.006] & 0.418 & 0.030 \\
+Scenario B (whole image) & DAR-UNet s1 & Bias & -0.108 & 0.37 → 0.40 & +0.026 [+0.009, +0.043] & 0.005 & 0.070 \\
+Scenario B (whole image) & DAR-UNet s1 & Gamma & -0.190 & 0.37 → 0.42 & +0.053 [+0.023, +0.082] & 0.014 & 0.070 \\
+Scenario B (whole image) & DAR-UNet s2 & Noise & -0.019 & 0.33 → 0.36 & +0.030 [+0.018, +0.042] & <0.001 & 0.110 \\
+Scenario B (whole image) & DAR-UNet s2 & Bias & -0.124 & 0.33 → 0.36 & +0.031 [+0.009, +0.052] & 0.003 & 0.120 \\
+Scenario B (whole image) & DAR-UNet s2 & Gamma & -0.293 & 0.33 → 0.38 & +0.051 [+0.019, +0.085] & 0.041 & 0.120 \\
+\bottomrule
+\end{tabular}
+\end{table}

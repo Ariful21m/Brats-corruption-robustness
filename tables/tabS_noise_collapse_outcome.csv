@@ -1,0 +1,33 @@
+Scenario,Run,Clean Dice,Noise S3 Dice,Dice drop,Collapse (drop ≥ 0.10)
+Scenario A (brain only),U-Net s0,0.8712,0.8298,0.0414,False
+Scenario A (brain only),U-Net s1,0.8757,0.8465,0.0292,False
+Scenario A (brain only),U-Net s2,0.8715,0.8526,0.0189,False
+Scenario A (brain only),Attention U-Net s0,0.8822,0.8481,0.0341,False
+Scenario A (brain only),Attention U-Net s1,0.8763,0.8474,0.0289,False
+Scenario A (brain only),Attention U-Net s2,0.8755,0.8322,0.0434,False
+Scenario A (brain only),ResUNet s0,0.8671,0.8304,0.0368,False
+Scenario A (brain only),ResUNet s1,0.8681,0.8289,0.0392,False
+Scenario A (brain only),ResUNet s2,0.8665,0.8195,0.047,False
+Scenario A (brain only),DAR-UNet s0,0.8753,0.8459,0.0294,False
+Scenario A (brain only),DAR-UNet s1,0.8726,0.8479,0.0247,False
+Scenario A (brain only),DAR-UNet s2,0.877,0.8473,0.0297,False
+Scenario A (brain only),SwinUNETR s0,0.8749,0.8543,0.0206,False
+Scenario A (brain only),SwinUNETR s1,0.8708,0.8597,0.0111,False
+Scenario A (brain only),SwinUNETR s2,0.8717,0.853,0.0188,False
+Scenario A (brain only),DAR-UNet (original),0.8499,0.8275,0.0224,False
+Scenario B (whole image),U-Net s0,0.8712,0.8352,0.0359,False
+Scenario B (whole image),U-Net s1,0.8757,0.8484,0.0274,False
+Scenario B (whole image),U-Net s2,0.8715,0.854,0.0175,False
+Scenario B (whole image),Attention U-Net s0,0.8822,0.8612,0.021,False
+Scenario B (whole image),Attention U-Net s1,0.8763,0.8441,0.0322,False
+Scenario B (whole image),Attention U-Net s2,0.8755,0.8438,0.0318,False
+Scenario B (whole image),ResUNet s0,0.8671,0.8087,0.0584,False
+Scenario B (whole image),ResUNet s1,0.8681,0.8291,0.039,False
+Scenario B (whole image),ResUNet s2,0.8665,0.8157,0.0508,False
+Scenario B (whole image),DAR-UNet s0,0.8753,0.8447,0.0306,False
+Scenario B (whole image),DAR-UNet s1,0.8726,0.6178,0.2548,True
+Scenario B (whole image),DAR-UNet s2,0.877,0.858,0.019,False
+Scenario B (whole image),SwinUNETR s0,0.8749,0.7791,0.0958,False
+Scenario B (whole image),SwinUNETR s1,0.8708,0.8351,0.0357,False
+Scenario B (whole image),SwinUNETR s2,0.8717,0.72,0.1517,True
+Scenario B (whole image),DAR-UNet (original),0.8499,0.6156,0.2343,True

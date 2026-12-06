@@ -1,0 +1,9 @@
+cohort,comparison,n,Mean difference in Dice [95% CI],p,"q (BH, 8)",r,Friedman p (5 architectures),Kendall W
+BraTS 2021 (new cases),DAR-UNet vs U-Net,886,"-0.0006 [-0.0029, +0.0015]",0.062,0.100,0.07,<0.001,0.034
+BraTS 2021 (new cases),DAR-UNet vs Attention U-Net,886,"+0.0014 [-0.0007, +0.0034]",0.004,0.011,0.11,<0.001,0.034
+BraTS 2021 (new cases),DAR-UNet vs ResUNet,886,"+0.0009 [-0.0013, +0.0032]",0.653,0.705,-0.02,<0.001,0.034
+BraTS 2021 (new cases),DAR-UNet vs SwinUNETR,886,"+0.0068 [+0.0046, +0.0090]",<0.001,<0.001,0.32,<0.001,0.034
+BraTS-Africa (glioma),DAR-UNet vs U-Net,95,"-0.0035 [-0.0157, +0.0070]",0.528,0.704,0.08,<0.001,0.053
+BraTS-Africa (glioma),DAR-UNet vs Attention U-Net,95,"-0.0006 [-0.0136, +0.0099]",0.042,0.083,0.24,<0.001,0.053
+BraTS-Africa (glioma),DAR-UNet vs ResUNet,95,"+0.0033 [-0.0104, +0.0151]",0.705,0.705,0.05,<0.001,0.053
+BraTS-Africa (glioma),DAR-UNet vs SwinUNETR,95,"+0.0301 [+0.0124, +0.0513]",0.003,0.011,0.35,<0.001,0.053

@@ -1,0 +1,1 @@
+Pre-specified comparison at S3: mean difference in ΔDice between DAR-UNet and each comparator in (a) Scenario A and (b) Scenario B. Bootstrap 95% CI, n = 74, seed-averaged; filled markers: q < 0.05 (Benjamini–Hochberg over 24 tests).

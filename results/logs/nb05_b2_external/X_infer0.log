@@ -1,0 +1,34 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795637665.880974     153 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20:14:57 part 0: 495 cases (0 already done), 15 models
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795637742.587585     213 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795637743.286211     195 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+get_mempolicy: Operation not permitted
+get_mempolicy: Operation not permitted
+20:23:59 part 0: 20 new cases, last africa/BraTS-SSA-00117-000 26.8 s
+20:34:21 part 0: 40 new cases, last africa/BraTS-SSA-00192-000 31.3 s
+20:43:13 part 0: 60 new cases, last brats21/BraTS2021_00095 23.4 s
+20:51:01 part 0: 80 new cases, last brats21/BraTS2021_01087 23.0 s
+20:58:47 part 0: 100 new cases, last brats21/BraTS2021_00188 23.3 s
+21:06:29 part 0: 120 new cases, last brats21/BraTS2021_01094 23.2 s
+21:14:12 part 0: 140 new cases, last brats21/BraTS2021_01324 23.0 s
+21:21:55 part 0: 160 new cases, last brats21/BraTS2021_01180 22.8 s
+21:29:38 part 0: 180 new cases, last brats21/BraTS2021_00703 23.0 s
+21:37:20 part 0: 200 new cases, last brats21/BraTS2021_00367 24.3 s
+21:45:03 part 0: 220 new cases, last brats21/BraTS2021_00340 23.0 s
+21:52:43 part 0: 240 new cases, last brats21/BraTS2021_01407 22.5 s
+22:00:24 part 0: 260 new cases, last brats21/BraTS2021_00430 22.6 s
+22:08:11 part 0: 280 new cases, last brats21/BraTS2021_00356 22.9 s
+22:16:00 part 0: 300 new cases, last brats21/BraTS2021_00542 23.7 s
+22:23:51 part 0: 320 new cases, last brats21/BraTS2021_00464 23.6 s
+22:31:41 part 0: 340 new cases, last brats21/BraTS2021_01114 23.5 s
+22:39:33 part 0: 360 new cases, last brats21/BraTS2021_00668 23.7 s
+22:47:24 part 0: 380 new cases, last brats21/BraTS2021_01591 25.6 s
+22:55:14 part 0: 400 new cases, last brats21/BraTS2021_01567 24.3 s
+23:03:03 part 0: 420 new cases, last brats21/BraTS2021_00505 23.8 s
+23:10:50 part 0: 440 new cases, last brats21/BraTS2021_00551 23.4 s
+23:18:39 part 0: 460 new cases, last brats21/BraTS2021_01037 23.3 s
+23:26:29 part 0: 480 new cases, last brats21/BraTS2021_01394 23.5 s
+23:32:09 INFER PART 0 DONE (495 new cases)

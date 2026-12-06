@@ -1,0 +1,8 @@
+Architecture,Parameters (M),GFLOPs per slice,ms per slice,Slices per s,Peak memory (GB),Clean Dice,Mean S3 Dice
+U-Net,7.76,21.3,2.73,367,2.0,0.8728,0.7733
+Attention U-Net,31.39,86.6,8.19,122,3.42,0.878,0.7755
+ResUNet,32.43,89.5,8.88,113,3.66,0.8672,0.7506
+DAR-UNet,9.57,23.1,4.55,220,2.01,0.875,0.7757
+SwinUNETR,25.14,36.1,14.02,71,3.13,0.8725,0.7862
+DAR-UNet −ASPP,8.13,22.5,4.44,225,2.14,0.8737,0.7831
+DAR-UNet −CBAM,9.56,23.0,3.66,273,2.15,0.8737,0.77

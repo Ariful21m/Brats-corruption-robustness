@@ -1,0 +1,7 @@
+Comparison,Scenario A (brain only),Scenario B (whole image)
+"Pre-specified tests significant (q < 0.05), of 24","8 (4 DAR-UNet lost less, 4 lost more)","18 (13 DAR-UNet lost less, 5 lost more)"
+Consistent in all three seed pairs (architectural),"DAR-UNet > ResUNet (Noise, +0.013); DAR-UNet > ResUNet (Gamma, +0.070); DAR-UNet < SwinUNETR (Resolution, -0.031)","DAR-UNet > SwinUNETR (Motion, +0.045); DAR-UNet > U-Net (Bias, +0.132); DAR-UNet > SwinUNETR (Bias, +0.124); DAR-UNet > U-Net (Gamma, +0.231); DAR-UNet > SwinUNETR (Gamma, +0.125); DAR-UNet < SwinUNETR (Resolution, -0.032); DAR-UNet > U-Net (Combined, +0.108); DAR-UNet > SwinUNETR (Combined, +0.090)"
+Mixed model agrees with Wilcoxon: sign / significance,24/24 / 18/24,24/24 / 7/24
+"Friedman, conditions with q < 0.05 (of 18)",18,18
+"Kendall's W, range",0.036–0.211,0.053–0.558
+"Best − worst architecture mean Dice, max over conditions",0.105,0.248

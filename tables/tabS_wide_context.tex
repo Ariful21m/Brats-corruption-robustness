@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Runs with a Dice drop ≥ 0.10 at S3 in networks with and without wide spatial context. Grouping defined after seeing the data (exploratory): wide context = DAR-UNet, DAR-UNet -CBAM and SwinUNETR; Fisher exact and Mann–Whitney tests.}
+\label{tab:tabS_wide_context}
+\small
+\begin{tabular}{l l l l l l l l l}
+\toprule
+Scenario & Corruption (S3) & Wide context: runs ≥ 0.10 & Local: runs ≥ 0.10 & Fisher p & Mann–Whitney p (drop) & DAR family, with ASPP: ≥ 0.10 & DAR family, without ASPP: ≥ 0.10 & Fisher p (ASPP) \\
+\midrule
+Scenario A (brain only) & Noise & 0/9 & 0/12 & 1.000 & 0.414 & 0/6 & 0/3 & 1.000 \\
+Scenario A (brain only) & Motion & 0/9 & 0/12 & 1.000 & 0.214 & 0/6 & 0/3 & 1.000 \\
+Scenario A (brain only) & Bias & 0/9 & 0/12 & 1.000 & 0.374 & 0/6 & 0/3 & 1.000 \\
+Scenario A (brain only) & Gamma & 7/9 & 11/12 & 0.553 & 0.060 & 6/6 & 2/3 & 0.333 \\
+Scenario B (whole image) & Noise & 4/9 & 0/12 & 0.021 & 0.021 & 3/6 & 0/3 & 0.464 \\
+Scenario B (whole image) & Motion & 1/9 & 0/12 & 0.429 & 0.127 & 0/6 & 0/3 & 1.000 \\
+Scenario B (whole image) & Bias & 7/9 & 8/12 & 0.659 & 0.749 & 4/6 & 0/3 & 0.167 \\
+Scenario B (whole image) & Gamma & 9/9 & 12/12 & 1.000 & 0.374 & 6/6 & 3/3 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

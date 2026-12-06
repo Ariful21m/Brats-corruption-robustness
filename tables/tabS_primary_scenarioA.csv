@@ -1,0 +1,25 @@
+Corruption (S3),Comparison,Mean d [95% CI],p,"q (BH, 24)",r (rank-biserial),Patients DAR better / worse,Seeds same sign (p<0.05),Architectural
+Noise,DAR-UNet vs U-Net,"+0.0019 [-0.0077, +0.0093]",0.037,0.088,0.28,42 / 32,2 (1),False
+Noise,DAR-UNet vs Attention U-Net,"+0.0076 [-0.0024, +0.0180]",0.007,0.023,0.36,48 / 26,3 (1),False
+Noise,DAR-UNet vs ResUNet,"+0.0131 [-0.0006, +0.0250]",<0.001,<0.001,0.65,58 / 16,3 (3),True
+Noise,DAR-UNet vs SwinUNETR,"-0.0111 [-0.0219, -0.0029]",0.003,0.016,-0.39,28 / 46,3 (2),False
+Motion,DAR-UNet vs U-Net,"+0.0035 [-0.0008, +0.0081]",0.124,0.229,0.21,40 / 34,3 (1),False
+Motion,DAR-UNet vs Attention U-Net,"+0.0057 [+0.0012, +0.0110]",0.004,0.017,0.38,51 / 23,2 (2),False
+Motion,DAR-UNet vs ResUNet,"-0.0003 [-0.0052, +0.0047]",0.959,0.998,0.01,38 / 36,1 (1),False
+Motion,DAR-UNet vs SwinUNETR,"-0.0046 [-0.0089, -0.0005]",<0.001,0.005,-0.44,23 / 51,3 (2),False
+Bias,DAR-UNet vs U-Net,"-0.0009 [-0.0161, +0.0124]",0.302,0.403,0.14,41 / 33,2 (0),False
+Bias,DAR-UNet vs Attention U-Net,"+0.0034 [-0.0053, +0.0122]",0.465,0.558,0.1,38 / 36,2 (0),False
+Bias,DAR-UNet vs ResUNet,"-0.0005 [-0.0175, +0.0160]",0.998,0.998,0.0,37 / 37,2 (1),False
+Bias,DAR-UNet vs SwinUNETR,"+0.0012 [-0.0100, +0.0111]",0.159,0.246,0.19,46 / 28,2 (1),False
+Gamma,DAR-UNet vs U-Net,"+0.0133 [-0.0120, +0.0378]",0.027,0.073,0.3,51 / 23,2 (2),False
+Gamma,DAR-UNet vs Attention U-Net,"+0.0160 [-0.0136, +0.0447]",0.045,0.099,0.27,49 / 25,2 (2),False
+Gamma,DAR-UNet vs ResUNet,"+0.0703 [+0.0374, +0.1054]",<0.001,<0.001,0.6,54 / 20,3 (3),True
+Gamma,DAR-UNet vs SwinUNETR,"-0.0298 [-0.0529, -0.0074]",0.012,0.037,-0.33,31 / 43,3 (2),False
+Resolution,DAR-UNet vs U-Net,"+0.0036 [-0.0045, +0.0120]",0.645,0.704,0.06,35 / 39,3 (0),False
+Resolution,DAR-UNet vs Attention U-Net,"+0.0055 [-0.0032, +0.0143]",0.153,0.246,0.19,41 / 33,2 (2),False
+Resolution,DAR-UNet vs ResUNet,"-0.0022 [-0.0106, +0.0054]",0.506,0.578,-0.09,34 / 40,1 (1),False
+Resolution,DAR-UNet vs SwinUNETR,"-0.0307 [-0.0454, -0.0182]",<0.001,<0.001,-0.82,10 / 64,3 (3),True
+Combined,DAR-UNet vs U-Net,"-0.0200 [-0.0399, -0.0010]",0.053,0.107,-0.26,28 / 46,3 (1),False
+Combined,DAR-UNet vs Attention U-Net,"-0.0185 [-0.0397, +0.0016]",0.164,0.246,-0.19,33 / 41,2 (2),False
+Combined,DAR-UNet vs ResUNet,"+0.0241 [-0.0027, +0.0531]",0.344,0.435,0.13,38 / 36,2 (1),False
+Combined,DAR-UNet vs SwinUNETR,"-0.0029 [-0.0371, +0.0327]",0.252,0.356,-0.15,27 / 47,2 (0),False

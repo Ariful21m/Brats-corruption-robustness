@@ -1,0 +1,1 @@
+Signals for identifying unreliable results. (a) AUROC of the three-seed ensemble variance for flagging failures; (b) risk–coverage curves in Scenario B (dotted: random order); (c) single runs and their ensemble; (d) change in Layer-CAM attribution inside the tumor against the change in Dice.

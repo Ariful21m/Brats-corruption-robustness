@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Training summary of the 21 runs: epochs, selected epoch, validation Dice for each tumor region and training time. Validation Dice: mean $\pm$ SD over three seeds at the selected epoch (37 validation patients, volumetric).}
+\label{tab:tabS_training}
+\small
+\begin{tabular}{l l l l l l l l}
+\toprule
+Architecture & Parameters (M) & Epochs run (s0/s1/s2) & Best epoch (s0/s1/s2) & Val WT Dice & Val TC Dice & Val ET Dice & Training hours (3 seeds) \\
+\midrule
+U-Net & 7.760 & 19/20/15 & 14/15/10 & 0.9205 $\pm$ 0.0013 & 0.8431 $\pm$ 0.0059 & 0.7986 $\pm$ 0.0165 & 5.100 \\
+Attention U-Net & 31.390 & 18/18/16 & 13/13/11 & 0.9220 $\pm$ 0.0015 & 0.8480 $\pm$ 0.0035 & 0.8151 $\pm$ 0.0021 & 11.700 \\
+ResUNet & 32.430 & 19/15/16 & 14/10/11 & 0.9220 $\pm$ 0.0003 & 0.8437 $\pm$ 0.0028 & 0.7933 $\pm$ 0.0195 & 11.600 \\
+DAR-UNet & 9.570 & 20/18/17 & 20/13/12 & 0.9227 $\pm$ 0.0007 & 0.8489 $\pm$ 0.0081 & 0.7945 $\pm$ 0.0125 & 6.900 \\
+SwinUNETR & 25.140 & 19/11/10 & 14/6/5 & 0.9202 $\pm$ 0.0020 & 0.8327 $\pm$ 0.0126 & 0.8004 $\pm$ 0.0130 & 12.500 \\
+DAR-UNet -ASPP & 8.130 & 19/20/20 & 14/20/17 & 0.9228 $\pm$ 0.0014 & 0.8497 $\pm$ 0.0013 & 0.8088 $\pm$ 0.0174 & 7.100 \\
+DAR-UNet -CBAM & 9.560 & 20/20/13 & 20/15/8 & 0.9203 $\pm$ 0.0009 & 0.8459 $\pm$ 0.0045 & 0.8016 $\pm$ 0.0146 & 5.800 \\
+\bottomrule
+\end{tabular}
+\end{table}

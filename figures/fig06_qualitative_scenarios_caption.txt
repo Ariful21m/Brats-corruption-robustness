@@ -1,0 +1,1 @@
+Example predictions for one patient. Predictions from four training runs on the same slice of test patient 97 under Noise and Gamma at S3 in Scenarios A and B. Numbers show whole-volume Dice scores.

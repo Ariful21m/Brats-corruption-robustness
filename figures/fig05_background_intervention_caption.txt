@@ -1,0 +1,1 @@
+Effect of changing the background. (a–c) Dice at Noise, Bias and Gamma S3 in Scenarios A and B. (d) Location of false-positive predictions. (e) Dice scores after removing predictions outside the brain, compared with Scenario A.

@@ -1,0 +1,39 @@
+Scenario,condition,chi2,p,"q (BH, 18)",Kendall W,highest,lowest,Spread of means
+Scenario A (brain only),Clean,18.2,0.001,n/a,0.061,Attention U-Net,ResUNet,0.011
+Scenario A (brain only),Noise S1,18.5,<0.001,0.002,0.063,Attention U-Net,ResUNet,0.011
+Scenario A (brain only),Noise S2,17.9,0.001,0.003,0.06,Attention U-Net,ResUNet,0.012
+Scenario A (brain only),Noise S3,31.8,<0.001,<0.001,0.108,SwinUNETR,ResUNet,0.029
+Scenario A (brain only),Motion S1,14.0,0.007,0.009,0.047,Attention U-Net,ResUNet,0.008
+Scenario A (brain only),Motion S2,16.9,0.002,0.004,0.057,SwinUNETR,U-Net,0.007
+Scenario A (brain only),Motion S3,12.7,0.013,0.015,0.043,SwinUNETR,ResUNet,0.01
+Scenario A (brain only),Bias S1,24.7,<0.001,<0.001,0.083,Attention U-Net,ResUNet,0.009
+Scenario A (brain only),Bias S2,14.5,0.006,0.009,0.049,Attention U-Net,ResUNet,0.009
+Scenario A (brain only),Bias S3,11.3,0.024,0.025,0.038,DAR-UNet,ResUNet,0.007
+Scenario A (brain only),Gamma S1,25.9,<0.001,<0.001,0.087,SwinUNETR,ResUNet,0.015
+Scenario A (brain only),Gamma S2,53.2,<0.001,<0.001,0.18,SwinUNETR,ResUNet,0.042
+Scenario A (brain only),Gamma S3,62.5,<0.001,<0.001,0.211,SwinUNETR,ResUNet,0.105
+Scenario A (brain only),Resolution S1,10.6,0.032,0.032,0.036,SwinUNETR,ResUNet,0.007
+Scenario A (brain only),Resolution S2,24.8,<0.001,<0.001,0.084,SwinUNETR,U-Net,0.014
+Scenario A (brain only),Resolution S3,44.2,<0.001,<0.001,0.149,SwinUNETR,U-Net,0.034
+Scenario A (brain only),Combined S1,14.8,0.005,0.008,0.05,SwinUNETR,U-Net,0.015
+Scenario A (brain only),Combined S2,13.0,0.011,0.013,0.044,SwinUNETR,ResUNet,0.035
+Scenario A (brain only),Combined S3,14.0,0.007,0.009,0.047,Attention U-Net,ResUNet,0.053
+Scenario B (whole image),Clean,18.2,0.001,n/a,0.061,Attention U-Net,ResUNet,0.011
+Scenario B (whole image),Noise S1,71.6,<0.001,<0.001,0.242,Attention U-Net,SwinUNETR,0.016
+Scenario B (whole image),Noise S2,112.9,<0.001,<0.001,0.381,Attention U-Net,SwinUNETR,0.044
+Scenario B (whole image),Noise S3,153.8,<0.001,<0.001,0.519,Attention U-Net,DAR-UNet,0.076
+Scenario B (whole image),Motion S1,106.8,<0.001,<0.001,0.361,Attention U-Net,SwinUNETR,0.036
+Scenario B (whole image),Motion S2,124.3,<0.001,<0.001,0.42,DAR-UNet,SwinUNETR,0.047
+Scenario B (whole image),Motion S3,114.7,<0.001,<0.001,0.388,DAR-UNet,SwinUNETR,0.047
+Scenario B (whole image),Bias S1,163.7,<0.001,<0.001,0.553,Attention U-Net,SwinUNETR,0.175
+Scenario B (whole image),Bias S2,165.0,<0.001,<0.001,0.558,DAR-UNet,SwinUNETR,0.149
+Scenario B (whole image),Bias S3,153.2,<0.001,<0.001,0.518,DAR-UNet,U-Net,0.134
+Scenario B (whole image),Gamma S1,123.4,<0.001,<0.001,0.417,Attention U-Net,ResUNet,0.121
+Scenario B (whole image),Gamma S2,146.6,<0.001,<0.001,0.495,DAR-UNet,U-Net,0.224
+Scenario B (whole image),Gamma S3,155.1,<0.001,<0.001,0.524,DAR-UNet,ResUNet,0.248
+Scenario B (whole image),Resolution S1,15.8,0.003,0.003,0.053,SwinUNETR,ResUNet,0.008
+Scenario B (whole image),Resolution S2,21.7,<0.001,<0.001,0.073,SwinUNETR,U-Net,0.014
+Scenario B (whole image),Resolution S3,42.1,<0.001,<0.001,0.142,SwinUNETR,U-Net,0.033
+Scenario B (whole image),Combined S1,110.4,<0.001,<0.001,0.373,DAR-UNet,ResUNet,0.114
+Scenario B (whole image),Combined S2,116.7,<0.001,<0.001,0.394,Attention U-Net,SwinUNETR,0.169
+Scenario B (whole image),Combined S3,59.3,<0.001,<0.001,0.2,DAR-UNet,U-Net,0.11

@@ -1,0 +1,1 @@
+Drop in mean whole-tumor Dice from clean data to S3 for every training run and original checkpoint in (a) Scenario A and (b) Scenario B; boxed cells: drop ≥ 0.10.
